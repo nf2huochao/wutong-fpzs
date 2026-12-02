@@ -2,6 +2,8 @@
 
 # Wutong Trade Assistant · Illustrated listing guide
 
+[Download the illustrated PDF guide (Chinese)](Wutong-Listing-Center-V0.3.0-Guide-zh.pdf)
+
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
 This guide follows the practical listing workflow in V0.3.0. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information.
@@ -14,7 +16,7 @@ This guide follows the practical listing workflow in V0.3.0. The application cur
 2. On Home (`首页`), review connection indicators and the onboarding guide. Each of the ten workflow steps opens a guide.
 3. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`).
 4. Enter an email address you control, read and confirm the Terms of Service and Privacy Policy, and select Get Verification Code (`获取验证码`). Enter the six-digit code from your mailbox and confirm. Never share the code with anyone.
-5. Confirm that your account is signed in. To switch accounts, use `切换账号` and follow the dialog.
+5. Confirm that your account is signed in. To switch accounts, use `切换账号` and select a saved email. Choose Add Account (`新增账号`) to open email verification for a different account.
 
 ![Home and onboarding](../assets/screenshots/home.png)
 
@@ -39,9 +41,11 @@ Open Account & Plans. Eligible accounts can claim 10 free credits once, with up 
 
 ![Quote and agreement confirmation before placing an order](../assets/screenshots/payment-order.png)
 
-Software charges do not include AI fees. Listing credits are deducted on successful platform acceptance, not merely a failed submission. Original-ID revisions follow the published no-repeat-charge rules. Refunds of eligible unused Basic credits and upgrades use the actual paid amount under the displayed rules.
+Software charges do not include AI fees. Listing credits are deducted on successful platform acceptance, not merely a failed submission. Corrections made via Published Products to items previously published by this app use no further listing credit. Refunds of eligible unused Basic credits and upgrades use the actual paid amount under the displayed rules.
 
 **Ready when:** the account shows an available trial or the purchased rights.
+
+Account & Plans initially displays locally cached information. Use Refresh Status for current prices and entitlements. If a pending order and the current price differ, you may continue with the old amount or confirm cancellation and create a new order. For the Custom plan, open and confirm its separate service agreement.
 
 ## 03. Install the collector extension
 
@@ -58,6 +62,8 @@ Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
 A functioning extension does not need to be reloaded after every desktop update. Only reload a new version when Wutong indicates that an extension update is required.
 
+On a signed-in 1688 product detail page, click **添加采集** to add the link to the current batch. Drag the round Wutong mark to move the control. Its badge shows the number of links in that batch; adding the same link again does not increase it.
+
 ## 04. Connect an Alibaba.com store
 
 Wutong publishes through approved Alibaba.com application interfaces. Use a merchant account and store you are authorized to manage.
@@ -65,7 +71,7 @@ Wutong publishes through approved Alibaba.com application interfaces. Use a merc
 ![Store API application guide](../assets/screenshots/shop-api-guide.png)
 
 1. In Home, open the Store API Application guide (`店铺 API 申请`). Follow the official developer links to register and create an appropriate application.
-2. Register the callback URL and request the permissions needed for authorization, categories, product forms, image upload, drafts, creation/modification and status queries. Actual permissions depend on platform approval.
+2. Register the callback URL and request the permissions needed for authorization, categories, product forms, image upload, creation/modification and status queries. Actual permissions depend on platform approval.
 3. After approval, find the application key, secret and registered callback URL. Keep the secret private.
 4. Open Settings → Store Connection (`设置 → 店铺链接`). Add a store (`新增店铺`), enter the correct values and save connection settings.
 5. Proceed to official store authorization, confirm the correct store and follow the official authorization page. Keep Wutong running, follow the callback guidance and check the connection settings.
@@ -115,8 +121,8 @@ Source data is limited to information available on the product page. Confirm sup
 ## 07. Prepare product information with AI
 
 1. Select one or more products in the workspace and click AI Processing (`AI处理`).
-2. In the scope dialog, select titles, properties, main images, selling points or detail images as needed. Confirm the task counts and click Start Processing (`开始处理`). AI usage is billed by your own provider.
-3. Monitor text/image progress and item status. Pause new tasks if necessary, retry only failed items or edit manually.
+2. In the scope dialog, select titles, properties, main images, selling points or detail images as needed. Confirm the task counts and click Start Processing (`开始处理`). Check the selected products, text tasks, newly generated images and reused images separately. Your AI provider may bill failed requests, timeouts and retries as well.
+3. Monitor text/image progress and item status. End AI Processing (`结束 AI 处理`) cancels queued work. Requests already sent may finish and write back. Wait for them to finish before deleting, recollecting or publishing those items.
 4. For images, review reference ordering, individual AI attempts, existing versions and local uploads. Check that generated images match the actual product, and preserve important manual edits.
 
 ![AI scope selection](../assets/screenshots/ai-selection.png)
@@ -159,7 +165,7 @@ Run One-click Check (`一键检查`), resolve missing or incorrect items, and cl
 
 1. Select reviewed, saved products and enter the Alibaba.com Publishing page (`国际站发品`). Check the intended store and profile.
 2. Review each product's readiness. Unprocessed, processing or incomplete products need further preparation. Ready to Submit (`可提交发布`) means local checks have passed; final platform validation still applies.
-3. If appropriate, save selected products as platform drafts (`保存所选到国际站草稿`). For formal publishing, select eligible products, click Publish Selected Products (`发布所选商品`), review the confirmation and only then submit.
+3. If information is incomplete, save it in the workspace. For publishing, select eligible products, click Publish Selected Products (`发布所选商品`), review the confirmation and only then submit.
 4. Review batch records and results. On failure, uncertainty or reconciliation messages, inspect the existing batch and platform state before retrying. Do not create duplicate submissions.
 
 ![Publishing page and readiness statuses](../assets/screenshots/publish.png)
@@ -170,7 +176,7 @@ Formal publishing is an external business operation. Confirm rights, store, comm
 
 1. Submitted products remain on the publishing page until the platform confirms the published status. The app schedules a status read after about 30 minutes.
 2. If still in review, wait or query status as prompted. For rejected listings, check the reason and follow the original-ID correction process rather than repeatedly creating new listings.
-3. Open Published Products (`已发商品`). Search by name or listing ID; inspect the seven product sections.
+3. Open Published Products (`已发布商品`). Search by name or listing ID; inspect the seven product sections.
 4. Select one or more items and choose Modify Selected Products (`修改所选商品`) to return them to the workspace with their original platform identifiers. There are up to 50 rows per page and 50 selected items across pages.
 5. Review and save your corrections, resubmit through the original-ID revision process and verify the subsequent platform result.
 
@@ -178,17 +184,29 @@ Formal publishing is an external business operation. Confirm rights, store, comm
 
 **Ready when:** the platform result is confirmed, necessary corrections are addressed and batch records are available to review.
 
+### Edit a listing that already exists in the store
+
+Updates from Published Products (`已发布商品`) to listings previously published by this software use no additional listing credit. Edit Original Product (`修改原商品`) reads an existing listing from the authorized store. Importing it into the workspace is free. When the platform accepts an update to an external listing through this path, one credit is used per item. For a pending or uncertain outcome, check the original receipt before retrying.
+
+Select the authorized store, read the list, search by platform ID, select the items and confirm import. Check the original ID, SKU prices and warehouse stock. Review each change and its cost before confirming. The receipt shows the outcome separately for every item.
+
+![Confirmation before importing an existing listing](../assets/screenshots/original-import.png)
+
 ## Maintenance, backup and updates
 
 ### Backup and migration
 
-From Home, make an all-store backup (`全店换机备份`) and store it securely. Install Wutong on the new computer, import the backup and restore required account/store settings according to the software prompts. Category profiles can also be exported/imported independently. Never publish merchant backups.
+From Home, make an all-store backup (`导出数据`) and store it securely. Install Wutong on the new computer, import the backup and restore required account/store settings according to the software prompts. Category profiles can also be exported/imported independently. Never publish merchant backups.
 
 ### Updating the app
 
 Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. A working collector extension does not need to be reinstalled each time.
 
 ![Software Update](../assets/screenshots/software-update.png)
+
+### Uninstall
+
+Save edits and exit from the Windows tray. Launch the supplied uninstaller or use Windows Installed Apps. The wizard removes the software and shortcuts and keeps products, settings and account data.
 
 ### Terms, privacy and support
 

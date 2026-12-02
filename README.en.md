@@ -2,6 +2,8 @@
 
 # Wutong Trade Assistant · Product Listing Center
 
+[Download the illustrated PDF guide (Chinese)](docs/Wutong-Listing-Center-V0.3.0-Guide-zh.pdf)
+
 ![Wutong Trade Assistant: From sourcing to global listings in one workspace](assets/posters/hero-en.png)
 
 ## In one sentence
@@ -43,7 +45,7 @@ Sign in with an email verification code. Eligible accounts may claim 10 free lis
 | AI assistance | Prepare English titles, selling points, properties and images against product facts and category rules; select tasks, track progress and retry items. |
 | Pricing rules | Calculate prices using procurement cost, exchange rate, quantity tiers and merchant rules; flag missing information and abnormal prices for review. |
 | Multiple stores and category profiles | Maintain parameters, generation rules, pricing rules and templates by store and category; generate initial rules with AI, edit manually or import/export JSON. |
-| Alibaba.com publishing | Distinguish unprocessed, processing, incomplete and ready products; save platform drafts or submit listings and read the actual result. |
+| Alibaba.com publishing | Distinguish unprocessed, processing, incomplete and ready products; submit listings and read the actual result. |
 | Published products | Search, paginate, inspect seven product sections and send multiple records back to the workspace for revision of the original listing ID; up to 50 rows/page and selections. |
 | Backup and migration | Back up all store product data, restore on another computer, and import/export category profiles. |
 
@@ -61,11 +63,17 @@ The current workbench batch and pending additions can contain up to 50 products.
 | 04 Connect an Alibaba.com store | 09 Submit listings to Alibaba.com |
 | 05 Configure AI and category profiles | 10 Review results and revise |
 
-Reuse configured rules for subsequent batches. Every step on the Home workflow opens a corresponding guide. **Review product facts and prices before publishing. Credits are deducted when the platform accepts a listing; failed submissions do not consume credits, and original-ID revisions follow the published no-repeat-charge rules.**
+Reuse configured rules for subsequent batches. Select a step on Home to read its instructions. **Review product facts and prices before publishing. Credits are deducted when the platform accepts a listing; failed submissions do not consume credits, and corrections to items published by Wutong via Published Products use no further listing credit.**
 
 [Open the illustrated step-by-step guide →](docs/USER-GUIDE.en.md)
 
+### Existing listings and corrections
+
+Updates from Published Products (`已发布商品`) to listings previously published by this software use no additional listing credit. Edit Original Product (`修改原商品`) reads an existing listing from the authorized store. Importing it into the workspace is free. When the platform accepts an update to an external listing through this path, one credit is used per item. For a pending or uncertain outcome, check the original receipt before retrying.
+
 ## Collector extension installation
+
+On a signed-in 1688 product detail page, click **添加采集** to add the link to the current batch. Drag the round Wutong mark to move the control. Its badge shows the number of links in that batch; adding the same link again does not increase it.
 
 ![Actual in-app extension installation guide](assets/screenshots/extension-guide.png)
 
@@ -129,6 +137,8 @@ Wutong is gradually developing its trade software series. The current product is
 This is the public software distribution and update repository for Wutong Trade Assistant. It provides product documentation, user guidance, release notes and verified installers. It does not distribute application source code or grant an open-source license. Use is subject to the actual authorization and applicable service agreement. Third-party licenses and notices accompany the official installer.
 
 ## Version history
+
+**December 3, 2026 · V0.3.0 documentation refresh.** The desktop build adds the draggable collection entry, supports importing existing store listings, and checks procurement units, SKU prices and stock when editing. Home → Export Data and Import Data handle migration. End AI Processing stops queued requests. The version number remains V0.3.0.
 
 | Version | Highlights | Status |
 | --- | --- | --- |
