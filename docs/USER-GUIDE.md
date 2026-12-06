@@ -2,11 +2,11 @@
 
 # 伍通外贸助手 · 发品中心图文使用指南
 
-[下载中文图文新手指南（PDF）](Wutong-Listing-Center-V0.3.0-Guide-zh.pdf)
+[下载中文图文新手指南（PDF）](Wutong-Listing-Center-V0.3.1-Guide-zh.pdf)
 
 [返回软件介绍](../README.md) ｜ [下载及版本](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-本指南按实际外贸发品顺序编写，适用于 V0.3.0。以下所有界面均为软件真实界面，账户、商品、订单、店铺和统计均使用演示数据；具体权限、售价、审核结果以实际使用时显示为准。截图中的商品链接与编号仅作演示，请使用自己的合法商品资料。
+本指南按实际外贸发品顺序编写，适用于 V0.3.1。以下所有界面均为软件真实界面，账户、商品、订单、店铺和统计均使用演示数据；具体权限、售价、审核结果以实际使用时显示为准。截图中的商品链接与编号仅作演示，请使用自己的合法商品资料。
 
 ![发品全流程](../assets/posters/flow-zh.png)
 
@@ -28,9 +28,9 @@
 
 ### 安装桌面软件
 
-1. 从[官方发行页](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005)下载 [Windows 64 位安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.0-b0005/wutong-setup-V0.3.0-b0005.exe)。如已取得完整安装包，运行其中的「伍通外贸助手-发品中心-0.3.0.exe」。
+1. 从[官方发行页](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.1-b0006)下载 [Windows 64 位安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.1-b0006/wutong-setup-V0.3.1-b0006.exe)。如已取得完整安装包，运行其中的「伍通外贸助手-发品中心-0.3.1.exe」。
 2. 打开安装程序，选择合适的安装目录，按向导完成安装。从桌面「伍通外贸助手」快捷方式启动。覆盖升级前请保存资料并从托盘退出旧版。
-3. 首页会显示工作台、采集扩展、AI 与店铺的连接状态，以及新手指南。点击任意发品步骤可查看详细说明。
+3. 首页会显示工作台、采集扩展、AI 与店铺的连接状态，以及新手指南。点击任意发品步骤可查看详细说明。新手指南上方会显示最新公告，点右侧关闭可收起本条。
 
 ![首页与新手指南](../assets/screenshots/home.png)
 

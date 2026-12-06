@@ -2,7 +2,7 @@
 
 # 伍通外贸助手 · 发品中心
 
-[下载中文图文新手指南（PDF）](docs/Wutong-Listing-Center-V0.3.0-Guide-zh.pdf)
+[下载中文图文新手指南（PDF）](docs/Wutong-Listing-Center-V0.3.1-Guide-zh.pdf)
 
 ![伍通外贸助手：从采集到发布，一站式外贸发品](assets/posters/hero-zh.png)
 
@@ -10,9 +10,11 @@
 
 **为阿里巴巴国际站商家打造的 Windows 桌面发品工作台：将 1688 批量采集、AI 商品处理、价格核算、平台发布和后续整改串成完整流程。**
 
-**V0.3.0 · Windows 10 / 11（64 位）** ｜ [下载 Windows 安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.0-b0005/wutong-setup-V0.3.0-b0005.exe) ｜ [图文用户使用指南](docs/USER-GUIDE.md) ｜ [版本历史](#版本更新历史)
+**V0.3.1 · Windows 10 / 11（64 位）** ｜ [下载 Windows 安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.1-b0006/wutong-setup-V0.3.1-b0006.exe) ｜ [图文用户使用指南](docs/USER-GUIDE.md) ｜ [版本历史](#版本更新历史)
 
-> [V0.3.0 首个正式发行版](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005) 已于 2026 年 12 月 6 日发布，构建号为 b0005。所有宣传配图均来自软件真实界面，商品、账号及统计为隔离演示数据；未来产品界面另有明确概念标识。
+> 已安装 V0.3.0 的用户可在软件内点击「检查更新」。1688 采集扩展继续使用 V0.3.0。
+
+宣传配图来自软件真实界面，商品、账号及统计使用演示数据。未来产品的概念图已单独标注。
 
 ## 真实痛点
 
@@ -26,7 +28,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| 官方下载 | [下载 V0.3.0 安装程序（64 位 Windows）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.0-b0005/wutong-setup-V0.3.0-b0005.exe) · [查看本版说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005) |
+| 官方下载 | [下载 V0.3.1 安装程序（64 位 Windows）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.1-b0006/wutong-setup-V0.3.1-b0006.exe) · [查看本版说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.1-b0006) |
 | 操作系统 | Windows 10 / 11，64 位 |
 | 浏览器 | Google Chrome 或 Microsoft Edge（采集扩展） |
 | 安装 | 运行下载的安装程序，按向导安装，然后从桌面快捷方式启动。覆盖升级前先保存资料，等待任务结束并退出助手。 |
@@ -138,12 +140,15 @@
 
 ## 版本更新历史
 
+**2026 年 12 月 6 日 · V0.3.1。** 首页新增可关闭的公告栏。启动时先显示本机保存的账户、套餐和客服资料，套餐价格与联系方式会在后续启动时更新。从店铺导入的商品可先在本机预览修改，正式发布时再核对。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.1-b0006)
+
 **2026 年 12 月 6 日 · V0.3.0 首次公开发行（b0005）。** 改善采购单位换算、阶梯报价和售价核对。修改原有商品时，调整主图次序、删除主图和首次添加详情图都能保留正确的图片对应关系，换图在确认提交后上传。[完整发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005)
 
 **2026 年 12 月 3 日 · V0.3.0 说明更新**　本版支持拖动采集入口、导入店铺已有商品、采购单位换算及按规格核对价格库存。首页可导出和导入数据，工作台可结束排队中的 AI 任务。
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
+| V0.3.1 | 首页公告、启动时更新公开资料、店铺商品本机预览 | 已正式发布 |
 | V0.3.0（b0005） | 发品中心、批量采集、AI 辅助、价格核算、多店铺主结构、发布状态与整改、邮箱账户和套餐、配套扩展、软件更新及新手指南 | 已正式发布 |
 
 同一展示版本内的后续修复使用独立构建编号。正式发行日期、构建编号和变更明细以 [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) 为准。
