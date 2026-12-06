@@ -28,7 +28,7 @@
 
 ### 安装桌面软件
 
-1. 使用已取得的「伍通外贸助手-发品中心-0.3.0.exe」，或在正式发布后前往官方 [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) 下载 Windows 64 位安装程序。
+1. 从[官方发行页](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005)下载 [Windows 64 位安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.0-b0005/wutong-setup-V0.3.0-b0005.exe)。如已取得完整安装包，运行其中的「伍通外贸助手-发品中心-0.3.0.exe」。
 2. 打开安装程序，选择合适的安装目录，按向导完成安装。从桌面「伍通外贸助手」快捷方式启动。覆盖升级前请保存资料并从托盘退出旧版。
 3. 首页会显示工作台、采集扩展、AI 与店铺的连接状态，以及新手指南。点击任意发品步骤可查看详细说明。
 

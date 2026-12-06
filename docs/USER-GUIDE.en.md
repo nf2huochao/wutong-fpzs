@@ -12,7 +12,7 @@ This guide follows the practical listing workflow in V0.3.0. The application cur
 
 ## 01. Install and sign in
 
-1. After public release, download the official Windows 64-bit installer from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases). Run the installation wizard and launch Wutong from its desktop shortcut.
+1. Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.0-b0005/wutong-setup-V0.3.0-b0005.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005). Run the installation wizard and launch Wutong from its desktop shortcut.
 2. On Home (`首页`), review connection indicators and the onboarding guide. Each of the ten workflow steps opens a guide.
 3. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`).
 4. Enter an email address you control, read and confirm the Terms of Service and Privacy Policy, and select Get Verification Code (`获取验证码`). Enter the six-digit code from your mailbox and confirm. Never share the code with anyone.

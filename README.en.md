@@ -10,9 +10,9 @@
 
 **A Windows desktop workspace for Alibaba.com merchants, connecting 1688 batch collection, AI-assisted product preparation, pricing, platform publishing and listing revision into one complete workflow.**
 
-**V0.3.0 · Windows 10 / 11 (64-bit)** | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases) | [Illustrated user guide](docs/USER-GUIDE.en.md) | [Version history](#version-history)
+**V0.3.0 · Windows 10 / 11 (64-bit)** | [Download the Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.0-b0005/wutong-setup-V0.3.0-b0005.exe) | [Illustrated user guide](docs/USER-GUIDE.en.md) | [Version history](#version-history)
 
-> V0.3.0 is being prepared for release; a public installer is not yet available. Promotional images use actual software screens with isolated demonstration data. The future product concept is clearly labeled. The current application interface is in Simplified Chinese.
+> The [first public release of V0.3.0](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005), build b0005, was published on December 6, 2026. Promotional images use actual software screens with isolated demonstration data. The future product concept is clearly labeled. The current application interface is in Simplified Chinese.
 
 ## Real pain points
 
@@ -26,10 +26,10 @@ Wutong keeps original supplier data separate, reuses merchant-defined category s
 
 | Item | Details |
 | --- | --- |
-| Official download | [GitHub Releases](https://github.com/nf2huochao/wutong-fpzs/releases) (installer available after public release) |
+| Official download | [Download V0.3.0 for 64-bit Windows](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.0-b0005/wutong-setup-V0.3.0-b0005.exe) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005) |
 | Operating system | Windows 10 / 11, 64-bit |
 | Browser | Google Chrome or Microsoft Edge for the collector extension |
-| Installation | Download the official Windows installer, follow the wizard and launch the desktop shortcut. No source code or development environment is required. |
+| Installation | Run the installer, follow the wizard and open the desktop shortcut. Before upgrading, save your work, wait for running tasks to finish and exit the app. |
 | First use | Follow the Home onboarding guide: email sign-in, trial or plan, extension, store authorization and AI / category settings. |
 
 Sign in with an email verification code. Eligible accounts may claim 10 free listing credits once, with up to 5 per store and one month of validity. Paid Basic, Standard, Credit Pack, Six-Month Unlimited and Custom plans are also available. Current prices, discounts, eligibility, validity and refund terms are shown in the software at purchase. Software plans do not include AI subscriptions or usage fees.
@@ -69,7 +69,7 @@ Reuse configured rules for subsequent batches. Select a step on Home to read its
 
 ### Existing listings and corrections
 
-Updates from Published Products (`已发布商品`) to listings previously published by this software use no additional listing credit. Edit Original Product (`修改原商品`) reads an existing listing from the authorized store. Importing it into the workspace is free. When the platform accepts an update to an external listing through this path, one credit is used per item. For a pending or uncertain outcome, check the original receipt before retrying.
+Updates from Published Products (`已发布商品`) to listings previously published by this software use no additional listing credit. Edit Original Product (`修改原商品`) reads an existing listing from the authorized store. Importing it into the workspace is free. When the platform accepts an update to an external listing through this path, one credit is used per item. If the update receipt is lost and a follow-up check still cannot confirm the outcome, the charge is waived. The app keeps the record and prevents duplicate submissions.
 
 ## Collector extension installation
 
@@ -130,7 +130,7 @@ Save edits and finish ongoing AI or publishing tasks before updating. Back up im
 
 ![Wutong series roadmap: current listing center and the planned DSH-AI trade workspace concept](assets/posters/series-en.png)
 
-Wutong is gradually developing its trade software series. The current product is the Product Listing Center. The next planned product is **Wutong DeepSeek Harness AI Trade Workspace (Wutong DSH-AI Trade Workspace)**, exploring a more comprehensive AI trade hub on the DSH platform. The concept is not a claim of released functionality; release timing and features are subject to official announcements.
+Wutong is gradually developing its trade software series. The Product Listing Center is available now. The next planned product is **Wutong DeepSeek Harness AI Trade Workspace (Wutong DSH-AI Trade Workspace)**, exploring a more comprehensive AI trade hub on the DSH platform. The concept is not a claim of released functionality; release timing and features are subject to official announcements.
 
 ## Software license and repository purpose
 
@@ -138,10 +138,12 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
+**December 6, 2026 · First public release of V0.3.0 (build b0005).** This build improves purchase-unit conversion and checks for tiered and SKU pricing. When editing existing listings, image references stay aligned when you reorder or remove main images or add the first detail image. Replacement images upload after you confirm the edit. [Full release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.0-b0005)
+
 **December 3, 2026 · V0.3.0 documentation refresh.** The desktop build adds the draggable collection entry, supports importing existing store listings, and checks procurement units, SKU prices and stock when editing. Home → Export Data and Import Data handle migration. End AI Processing stops queued requests. The version number remains V0.3.0.
 
 | Version | Highlights | Status |
 | --- | --- | --- |
-| V0.3.0 | Listing center, batch collection, AI assistance, pricing, store/category profiles, publishing status and revision, email accounts and plans, collector extension, software updates and onboarding guides | Preparing for release |
+| V0.3.0 (b0005) | Listing center, batch collection, AI assistance, pricing, store/category profiles, publishing status and revision, email accounts and plans, collector extension, software updates and onboarding guides | Released |
 
 Subsequent fixes within the same display version use distinct build identifiers. See [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) for the actual release date, build and change log.
