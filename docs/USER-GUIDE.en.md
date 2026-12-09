@@ -2,19 +2,19 @@
 
 # Wutong Trade Assistant · Illustrated listing guide
 
-[Download the illustrated PDF guide (Chinese)](Wutong-Listing-Center-V0.3.1-Guide-zh.pdf)
+[Download the illustrated PDF guide (Chinese)](Wutong-Listing-Center-V0.3.2-Guide-zh.pdf)
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-This guide follows the practical listing workflow in V0.3.1. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information.
+This guide follows the practical listing workflow in V0.3.2. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information.
 
 ![End-to-end workflow](../assets/posters/flow-en.png)
 
 ## 01. Install and sign in
 
-1. Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.1-b0006/wutong-setup-V0.3.1-b0006.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.1-b0006). Run the installation wizard and launch Wutong from its desktop shortcut.
+1. Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.2-b0007/wutong-setup-V0.3.2-b0007.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.2-b0007). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
 2. On Home (`首页`), review connection indicators and the onboarding guide. Each of the ten workflow steps opens a guide. Current announcements appear above the guide. Select the close button on the right to dismiss one.
-3. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`).
+3. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`). If an offer appears, close it in the upper right or press Esc. It appears at most once per app session.
 4. Enter an email address you control, read and confirm the Terms of Service and Privacy Policy, and select Get Verification Code (`获取验证码`). Enter the six-digit code from your mailbox and confirm. Never share the code with anyone.
 5. Confirm that your account is signed in. To switch accounts, use `切换账号` and select a saved email. Choose Add Account (`新增账号`) to open email verification for a different account.
 
