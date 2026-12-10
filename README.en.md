@@ -2,7 +2,7 @@
 
 # Wutong Trade Assistant · Product Listing Center
 
-[Download the illustrated PDF guide (Chinese)](docs/Wutong-Listing-Center-V0.3.2-Guide-zh.pdf)
+[Download the illustrated PDF guide (Chinese)](docs/Wutong-Listing-Center-V0.3.3-Guide-zh.pdf)
 
 ![Wutong Trade Assistant: From sourcing to global listings in one workspace](assets/posters/hero-en.png)
 
@@ -10,7 +10,7 @@
 
 **A Windows desktop workspace for Alibaba.com merchants, connecting 1688 batch collection, AI-assisted product preparation, pricing, platform publishing and listing revision into one complete workflow.**
 
-**V0.3.2 · Windows 10 / 11 (64-bit)** | [Download the Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.2-b0007/wutong-setup-V0.3.2-b0007.exe) | [Illustrated user guide](docs/USER-GUIDE.en.md) | [Version history](#version-history)
+**V0.3.3 · Windows 10 / 11 (64-bit)** | [Download the Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.3-b0008/wutong-setup-V0.3.3-b0008.exe) | [Illustrated user guide](docs/USER-GUIDE.en.md) | [Version history](#version-history)
 
 > Already using V0.3.0? Choose **检查更新** (Check for Updates) in the app. The 1688 collector extension remains at V0.3.0.
 
@@ -28,7 +28,7 @@ Wutong keeps original supplier data separate, reuses merchant-defined category s
 
 | Item | Details |
 | --- | --- |
-| Official download | [Download V0.3.2 for 64-bit Windows](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.2-b0007/wutong-setup-V0.3.2-b0007.exe) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.2-b0007) |
+| Official download | [Download V0.3.3 for 64-bit Windows](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.3-b0008/wutong-setup-V0.3.3-b0008.exe) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008) |
 | Operating system | Windows 10 / 11, 64-bit |
 | Browser | Google Chrome or Microsoft Edge for the collector extension |
 | Installation | Before upgrading, save your work, wait for tasks to finish and exit Wutong. Choose separate folders for the app and your data. You can create a desktop shortcut and launch Wutong when setup finishes. |
@@ -140,6 +140,8 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
+**December 10, 2026 · V0.3.3.** The early-bird poster is included in the installer. Open Account & Plans to view it offline. It appears once per app session. [View the poster](assets/offers/early-bird-v033.webp) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008)
+
 **December 9, 2026 · V0.3.2.** Choose separate locations for the app and your data, create an optional desktop shortcut and launch Wutong when setup finishes. Offers in Account & Plans appear at most once per session. Press Esc to dismiss one. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.2-b0007)
 
 **December 6, 2026 · V0.3.1.** Home now shows service announcements and offers that you can dismiss. Account, plan and contact details appear from this device at startup. Later launches check for price and contact changes. Preview edits to imported store listings locally before confirming them for publication. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.1-b0006)
@@ -150,6 +152,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 | Version | Highlights | Status |
 | --- | --- | --- |
+| V0.3.3 | Bundled early-bird poster with offline viewing | Released |
 | V0.3.2 | Separate app and data folders, optional shortcut and launch, and offers in Account & Plans | Released |
 | V0.3.1 | Home announcements, cached account details and local listing previews | Released |
 | V0.3.0 (b0005) | Listing center, batch collection, AI assistance, pricing, store/category profiles, publishing status and revision, email accounts and plans, collector extension, software updates and onboarding guides | Released |

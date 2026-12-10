@@ -2,7 +2,7 @@
 
 # 伍通外贸助手 · 发品中心
 
-[下载中文图文新手指南（PDF）](docs/Wutong-Listing-Center-V0.3.2-Guide-zh.pdf)
+[下载中文图文新手指南（PDF）](docs/Wutong-Listing-Center-V0.3.3-Guide-zh.pdf)
 
 ![伍通外贸助手：从采集到发布，一站式外贸发品](assets/posters/hero-zh.png)
 
@@ -10,7 +10,7 @@
 
 **为阿里巴巴国际站商家打造的 Windows 桌面发品工作台：将 1688 批量采集、AI 商品处理、价格核算、平台发布和后续整改串成完整流程。**
 
-**V0.3.2 · Windows 10 / 11（64 位）** ｜ [下载 Windows 安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.2-b0007/wutong-setup-V0.3.2-b0007.exe) ｜ [图文用户使用指南](docs/USER-GUIDE.md) ｜ [版本历史](#版本更新历史)
+**V0.3.3 · Windows 10 / 11（64 位）** ｜ [下载 Windows 安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.3-b0008/wutong-setup-V0.3.3-b0008.exe) ｜ [图文用户使用指南](docs/USER-GUIDE.md) ｜ [版本历史](#版本更新历史)
 
 > 已安装 V0.3.0 的用户可在软件内点击「检查更新」。1688 采集扩展继续使用 V0.3.0。
 
@@ -28,7 +28,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| 官方下载 | [下载 V0.3.2 安装程序（64 位 Windows）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.2-b0007/wutong-setup-V0.3.2-b0007.exe) · [查看本版说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.2-b0007) |
+| 官方下载 | [下载 V0.3.3 安装程序（64 位 Windows）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.3-b0008/wutong-setup-V0.3.3-b0008.exe) · [查看本版说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008) |
 | 操作系统 | Windows 10 / 11，64 位 |
 | 浏览器 | Google Chrome 或 Microsoft Edge（采集扩展） |
 | 安装 | 先保存工作、等任务结束并退出旧版。按向导分别选择程序目录和用户资料目录，再选择是否创建桌面快捷方式、安装后是否立即启动。 |
@@ -140,6 +140,8 @@
 
 ## 版本更新历史
 
+**2026 年 12 月 10 日 · V0.3.3。** 早鸟活动海报随安装包提供，断网也能在「账户与套餐」中查看。每次启动最多显示一次。[查看本版海报](assets/offers/early-bird-v033.webp) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008)
+
 **2026 年 12 月 9 日 · V0.3.2。** 安装时可分别选择程序目录和用户资料目录，按需创建桌面快捷方式，完成后可立即启动。每次启动后首次进入「账户与套餐」可查看活动海报，按 Esc 即可关闭。[发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.2-b0007)
 
 **2026 年 12 月 6 日 · V0.3.1。** 首页新增可关闭的公告栏。启动时先显示本机保存的账户、套餐和客服资料，套餐价格与联系方式会在后续启动时更新。从店铺导入的商品可先在本机预览修改，正式发布时再核对。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.1-b0006)
@@ -150,6 +152,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
+| V0.3.3 | 早鸟活动海报可离线查看 | 已正式发布 |
 | V0.3.2 | 新安装向导、独立资料目录、账户活动海报 | 已正式发布 |
 | V0.3.1 | 首页公告、启动时更新公开资料、店铺商品本机预览 | 已正式发布 |
 | V0.3.0（b0005） | 发品中心、批量采集、AI 辅助、价格核算、多店铺主结构、发布状态与整改、邮箱账户和套餐、配套扩展、软件更新及新手指南 | 已正式发布 |
