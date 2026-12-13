@@ -140,7 +140,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
-**December 10, 2026 · V0.3.3.** The early-bird poster is included in the installer. Open Account & Plans to view it offline. It appears once per app session. [View the poster](assets/offers/early-bird-v033.webp) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008)
+**December 14, 2026 · V0.3.3.** The early-bird poster is included in the installer. Open Account & Plans to view it offline. It appears once per app session. [View the poster](assets/offers/early-bird-v033.webp) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008)
 
 **December 9, 2026 · V0.3.2.** Choose separate locations for the app and your data, create an optional desktop shortcut and launch Wutong when setup finishes. Offers in Account & Plans appear at most once per session. Press Esc to dismiss one. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.2-b0007)
 

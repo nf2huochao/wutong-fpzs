@@ -140,7 +140,7 @@
 
 ## 版本更新历史
 
-**2026 年 12 月 10 日 · V0.3.3。** 早鸟活动海报随安装包提供，断网也能在「账户与套餐」中查看。每次启动最多显示一次。[查看本版海报](assets/offers/early-bird-v033.webp) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008)
+**2026 年 12 月 14 日 · V0.3.3。** 早鸟活动海报随安装包提供，断网也能在「账户与套餐」中查看。每次启动最多显示一次。[查看本版海报](assets/offers/early-bird-v033.webp) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008)
 
 **2026 年 12 月 9 日 · V0.3.2。** 安装时可分别选择程序目录和用户资料目录，按需创建桌面快捷方式，完成后可立即启动。每次启动后首次进入「账户与套餐」可查看活动海报，按 Esc 即可关闭。[发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.2-b0007)
 
