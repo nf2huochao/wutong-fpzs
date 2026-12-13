@@ -2,17 +2,17 @@
 
 # Wutong Trade Assistant · Illustrated listing guide
 
-[Download the illustrated PDF guide (Chinese)](Wutong-Listing-Center-V0.3.3-Guide-zh.pdf)
+[Download the illustrated PDF guide (Chinese)](Wutong-Listing-Center-V0.3.5-Guide-zh.pdf)
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-This guide follows the practical listing workflow in V0.3.3. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information.
+This guide follows the practical listing workflow in V0.3.5. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information.
 
 ![End-to-end workflow](../assets/posters/flow-en.png)
 
 ## 01. Install and sign in
 
-1. Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.3-b0008/wutong-setup-V0.3.3-b0008.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.3-b0008). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
+1. Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
 2. On Home (`首页`), review connection indicators and the onboarding guide. Each of the ten workflow steps opens a guide. Current announcements appear above the guide. Select the close button on the right to dismiss one.
 3. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`). The early-bird poster comes with the app and can be viewed offline. Close it in the upper right or press Esc. It appears at most once per app session. Contact support to confirm eligibility and check the order amount before paying.
 4. Enter an email address you control, read and confirm the Terms of Service and Privacy Policy, and select Get Verification Code (`获取验证码`). Enter the six-digit code from your mailbox and confirm. Never share the code with anyone.
@@ -48,6 +48,8 @@ Software charges do not include AI fees. Listing credits are deducted on success
 Account & Plans initially displays locally cached information. Use Refresh Status for current prices and entitlements. If a pending order and the current price differ, you may continue with the old amount or confirm cancellation and create a new order. For the Custom plan, open and confirm its separate service agreement.
 
 ## 03. Install the collector extension
+
+> Already using the 1688 collector? Save V0.3.5 from the Home page, copy its files into the original extension folder, replace matching files, reload the extension in your browser and refresh the workbench and product pages.
 
 Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
