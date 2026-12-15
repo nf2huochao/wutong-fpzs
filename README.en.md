@@ -2,17 +2,22 @@
 
 # Wutong Trade Assistant · Product Listing Center
 
-[Download the illustrated PDF guide (Chinese)](docs/Wutong-Listing-Center-V0.3.5-Guide-zh.pdf)
+| V0.3.5 | Download | Quick start |
+| --- | --- | --- |
+| Windows 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) | [Windows PDF in Chinese](docs/Wutong-Listing-Center-V0.3.5-Guide-zh.pdf) |
+| Mac public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/Wutong-0.3.5-macOS-arm64-beta.dmg) | [Mac PDF in English](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) |
+
+> **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
 ![Wutong Trade Assistant: From sourcing to global listings in one workspace](assets/posters/hero-en.png)
 
 ## In one sentence
 
-**A Windows desktop workspace for Alibaba.com merchants, connecting 1688 batch collection, AI-assisted product preparation, pricing, platform publishing and listing revision into one complete workflow.**
+**Prepare Alibaba.com listings from 1688 products. Collect in batches, edit images and English copy, check prices, publish and track review results in one workspace.**
 
-**V0.3.5 · Windows 10 / 11 (64-bit)** | [Download the Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) | [Illustrated user guide](docs/USER-GUIDE.en.md) | [Version history](#version-history)
+[Illustrated user guide](docs/USER-GUIDE.en.md) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009) · [Version history](#version-history)
 
-> Already using V0.3.0? Choose **检查更新** (Check for Updates) in the app. The 1688 collector extension remains at V0.3.0.
+Your account, plan and credits work on both platforms. Product files stay on each computer. To move them, back up first, then use 导入数据 (Import Data) on the new computer and check the results.
 
 Screenshots show the Chinese-language app with demonstration products, accounts and statistics. Images of planned products are labeled as concepts.
 
@@ -28,10 +33,9 @@ Wutong keeps original supplier data separate, reuses merchant-defined category s
 
 | Item | Details |
 | --- | --- |
-| Official download | [Download V0.3.5 for 64-bit Windows](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009) |
-| Operating system | Windows 10 / 11, 64-bit |
+| Windows | Before upgrading, save your work, wait for tasks to finish and exit Wutong. Choose separate folders for the app and your data. You can create a desktop shortcut and launch Wutong when setup finishes. |
+| Mac | Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications. |
 | Browser | Google Chrome or Microsoft Edge for the collector extension |
-| Installation | Before upgrading, save your work, wait for tasks to finish and exit Wutong. Choose separate folders for the app and your data. You can create a desktop shortcut and launch Wutong when setup finishes. |
 | First use | Follow the Home onboarding guide: email sign-in, trial or plan, extension, store authorization and AI / category settings. |
 
 Sign in with an email verification code. Eligible accounts may claim 10 free listing credits once, with up to 5 per store and one month of validity. Paid Basic, Standard, Credit Pack, Six-Month Unlimited and Custom plans are also available. Current prices, discounts, eligibility, validity and refund terms are shown in the software at purchase. Software plans do not include AI subscriptions or usage fees.
@@ -84,7 +88,7 @@ On a signed-in 1688 product detail page, click **添加采集** to add the link 
 3. Enable Developer mode, choose Load unpacked, and select the full folder containing `manifest.json`.
 4. Launch Wutong and sign in. Copy the extension pairing code using the in-app guide and pair the extension. Open a signed-in 1688 product page.
 
-There is no need to reinstall a working extension every time the desktop app is updated. Reload the new extension only when the software indicates that an extension update is required.
+Upgrading an older collector? Copy the V0.3.5 extension files from Home into the existing extension folder, replacing matching files. Reload the extension in your browser and refresh the workspace and product pages.
 
 ## AI services and platform authorization
 
@@ -97,9 +101,9 @@ Wutong is independently operated and is not an official Alibaba, 1688, OpenAI or
 
 ## Software updates
 
-The app can check for updates on startup. You may also use Settings → Software Update or the Windows tray menu. After downloading, the app verifies the release manifest and installer before prompting you to launch the installation wizard.
+**Windows** — The app can check for updates on startup. You may also use Settings → Software Update or the Windows tray menu. After downloading, the app verifies the release manifest and installer before prompting you to launch the installation wizard.
 
-Save edits and finish ongoing AI or publishing tasks before updating. Back up important product data. See [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) for the actual release builds and notes. If network checks fail, try again later.
+**Mac public beta** — Save edits and wait for collection, AI and publishing to finish. Select 导出数据 (Export Data) on Home to back up your workspace. Choose 退出伍通外贸助手 (Quit) in the menu bar. Get the new DMG from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases), check compatibility and manually replace Wutong.app in Applications.
 
 ## Data and privacy
 
@@ -112,7 +116,7 @@ Save edits and finish ongoing AI or publishing tasks before updating. Back up im
 
 **Extension not connected?** Start the desktop assistant, sign in, enable and pair the matching collection extension, then follow the in-app installation guide.
 
-**Another local browser prompts for pairing?** Use Pair Another Browser from the Wutong desktop tray menu, confirm on the desktop and open the short-lived, one-time link in your trusted local browser. Do not share it.
+**Another browser needs pairing?** Select 配对其他浏览器 (Pair Another Browser) from the Windows tray or Mac menu bar and follow the prompts in a trusted browser on this computer. Keep the one-time link private. The 1688 extension uses its own pairing code from Home.
 
 **Can I publish immediately after collection?** Collection retrieves source data. Review missing items, category, content, images, specifications and sale prices, then save. Formal publishing is available when the local readiness criteria are met.
 
@@ -136,9 +140,11 @@ Wutong is gradually developing its trade software series. The Product Listing Ce
 
 ## Software license and repository purpose
 
-This is the public software distribution and update repository for Wutong Trade Assistant. It provides product documentation, user guidance, release notes and verified installers. It does not distribute application source code or grant an open-source license. Use is subject to the actual authorization and applicable service agreement. Third-party licenses and notices accompany the official installer.
+This is the public software distribution and update repository for Wutong Trade Assistant. It provides product documentation, user guidance, release notes and installers for Windows and Mac. It does not distribute application source code or grant an open-source license. Use is subject to the actual authorization and applicable service agreement. Third-party licenses and notices accompany the official installer.
 
 ## Version history
+
+**December 16, 2026 · V0.3.5 Mac public beta** for Apple silicon. Read page 2 of the [Mac guide](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) before installing.
 
 **December 14, 2026 · V0.3.5.** Faster dashboard and workbench, more complete 1688 variant capture, and a warning when higher quantities cost more per unit. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009)
 
@@ -156,7 +162,7 @@ Already using the 1688 collector? Save V0.3.5 from the Home page, copy its files
 
 | Version | Highlights | Status |
 | --- | --- | --- |
-| V0.3.5 | Faster loading, variant checks and purchase price warnings | Released |
+| V0.3.5 | Faster loading, variant checks and purchase price warnings | Windows stable · Mac public beta |
 | V0.3.3 | Bundled early-bird poster with offline viewing | Released |
 | V0.3.2 | Separate app and data folders, optional shortcut and launch, and offers in Account & Plans | Released |
 | V0.3.1 | Home announcements, cached account details and local listing previews | Released |

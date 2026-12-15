@@ -2,7 +2,7 @@
 
 # Wutong Trade Assistant · Illustrated listing guide
 
-[Download the illustrated PDF guide (Chinese)](Wutong-Listing-Center-V0.3.5-Guide-zh.pdf)
+[Mac quick start (English PDF)](Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) · [Windows guide (Chinese PDF)](Wutong-Listing-Center-V0.3.5-Guide-zh.pdf)
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
@@ -12,11 +12,28 @@ This guide follows the practical listing workflow in V0.3.5. The application cur
 
 ## 01. Install and sign in
 
-1. Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
-2. On Home (`首页`), review connection indicators and the onboarding guide. Each of the ten workflow steps opens a guide. Current announcements appear above the guide. Select the close button on the right to dismiss one.
-3. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`). The early-bird poster comes with the app and can be viewed offline. Close it in the upper right or press Esc. It appears at most once per app session. Contact support to confirm eligibility and check the order amount before paying.
-4. Enter an email address you control, read and confirm the Terms of Service and Privacy Policy, and select Get Verification Code (`获取验证码`). Enter the six-digit code from your mailbox and confirm. Never share the code with anyone.
-5. Confirm that your account is signed in. To switch accounts, use `切换账号` and select a saved email. Choose Add Account (`新增账号`) to open email verification for a different account.
+### Mac public beta
+
+> **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
+
+1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/Wutong-0.3.5-macOS-arm64-beta.dmg).
+2. Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications.
+3. Wutong opens Home in a local browser. To reopen it, choose 打开首页 from the Wutong menu bar icon. Use Chrome or Edge for the collector. Try one product before starting a batch.
+
+Your account, plan and credits work on both platforms. Product files stay on each computer. To move them, back up first, then use 导入数据 (Import Data) on the new computer and check the results.
+
+**Another browser needs pairing?** Select 配对其他浏览器 (Pair Another Browser) from the Windows tray or Mac menu bar and follow the prompts in a trusted browser on this computer. Keep the one-time link private. The 1688 extension uses its own pairing code from Home.
+
+### Windows stable
+
+Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
+
+### Sign in on either platform
+
+1. On Home (`首页`), review connection indicators and the onboarding guide. Each of the ten workflow steps opens a guide. Current announcements appear above the guide. Select the close button on the right to dismiss one.
+2. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`). The early-bird poster comes with the app and can be viewed offline. Close it in the upper right or press Esc. It appears at most once per app session. Contact support to confirm eligibility and check the order amount before paying.
+3. Enter an email address you control, read and confirm the Terms of Service and Privacy Policy, and select Get Verification Code (`获取验证码`). Enter the six-digit code from your mailbox and confirm. Never share the code with anyone.
+4. Confirm that your account is signed in. To switch accounts, use `切换账号` and select a saved email. Choose Add Account (`新增账号`) to open email verification for a different account.
 
 ![Home and onboarding](../assets/screenshots/home.png)
 
@@ -202,13 +219,17 @@ From Home, make an all-store backup (`导出数据`) and store it securely. Inst
 
 ### Updating the app
 
-Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. A working collector extension does not need to be reinstalled each time.
+**Mac public beta** — Save edits and wait for collection, AI and publishing to finish. Select 导出数据 (Export Data) on Home to back up your workspace. Choose 退出伍通外贸助手 (Quit) in the menu bar. Get the new DMG from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases), check compatibility and manually replace Wutong.app in Applications.
+
+**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. A working collector extension does not need to be reinstalled each time.
 
 ![Software Update](../assets/screenshots/software-update.png)
 
 ### Uninstall
 
-Save edits and exit from the Windows tray. Launch the supplied uninstaller or use Windows Installed Apps. The wizard removes the software and shortcuts and keeps products, settings and account data.
+**Mac** — Back up your work and quit Wutong from the menu bar. Move Wutong.app from Applications to the Trash. Local data is stored separately in `~/Library/Application Support/WutongTradePublisher`.
+
+**Windows** — Save edits and exit from the Windows tray. Launch the supplied uninstaller or use Windows Installed Apps. The wizard removes the software and shortcuts and keeps products, settings and account data.
 
 ### Terms, privacy and support
 
