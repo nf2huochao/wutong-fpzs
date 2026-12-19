@@ -6,7 +6,7 @@
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-This guide follows the practical listing workflow in V0.3.5. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information.
+This guide follows the practical listing workflow in Windows V0.3.6 / Mac V0.3.5. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. Screenshots and PDF guides show V0.3.5.
 
 ![End-to-end workflow](../assets/posters/flow-en.png)
 
@@ -26,7 +26,7 @@ Your account, plan and credits work on both platforms. Product files stay on eac
 
 ### Windows stable
 
-Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
+Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.6-b0010/wutong-setup-V0.3.6-b0010.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
 
 ### Sign in on either platform
 
@@ -105,9 +105,30 @@ A category profile (`主结构`) is a repeatable merchant-defined rule set for p
 
 ### Configure AI
 
-1. Open Settings → AI Connection (`AI 连接`). Select your authorized Codex CLI or your own authorized API provider and fill in the required settings.
+1. Open Settings → AI Connection (`AI 连接`). Select your authorized CLI or API provider and fill in the required settings.
 2. Read the AI risk notice before saving or checking a newly selected connection. Never disclose API keys publicly.
 3. Check the connection. Under Models & Efficiency (`模型与效率`), select available text/image models and parallelism suitable for your account permissions, quota and network conditions.
+
+<a id="cli-036"></a>
+
+### Six additional CLI options in Windows V0.3.6
+
+Install the provider’s command-line tool and sign in or configure access as required. The desktop app alone may not include the command.
+
+| Connection | Command | Tasks in this version |
+| --- | --- | --- |
+| Tencent WorkBuddy | codebuddy | Text |
+| Google Antigravity | agy | Text |
+| Volcengine ArkCLI | arkcli | Text and reference-image editing |
+| Alibaba Cloud Bailian | bl | Text and reference-image editing |
+| MiniMax CLI | mmx | Text and reference-image editing (H3) |
+| DeepSeek Harness | dsh | Text |
+
+1. Under Settings → AI Connection, choose a tool and save. Use 检查程序 to check that the tool starts. If it cannot be found, check the local executable path.
+2. Under Models & Efficiency, select Economy, Balanced or High Quality, choose a model ID, or keep the CLI default. Never put a secret in a model ID field. The app saves each tool’s choices separately.
+3. Try one product first. Deselect image tasks for text-only tools. None of these six integrations supports AI image review yet. Confirm that you may share the product data with your provider. Requests may incur charges.
+
+**Verification scope**　The new integrations were tested offline. Local checks and model suggestions do not verify account access. Availability and cost depend on the tool version, account and provider terms.
 
 ![AI connection settings](../assets/screenshots/ai-connection.png)
 

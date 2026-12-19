@@ -2,10 +2,10 @@
 
 # 伍通外贸助手 · 发品中心
 
-| V0.3.5 | 下载安装包 | 新手指南 |
+| 平台与版本 | 下载安装包 | 新手指南 |
 | --- | --- | --- |
-| Windows 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/wutong-setup-V0.3.5-b0009.exe) | [Windows 中文 PDF](docs/Wutong-Listing-Center-V0.3.5-Guide-zh.pdf) |
-| Mac 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/Wutong-0.3.5-macOS-arm64-beta.dmg) | [Mac 中文 PDF](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-zh.pdf) |
+| Windows V0.3.6 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.6-b0010/wutong-setup-V0.3.6-b0010.exe) | [Windows 中文 PDF](docs/Wutong-Listing-Center-V0.3.5-Guide-zh.pdf) |
+| Mac V0.3.5 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/Wutong-0.3.5-macOS-arm64-beta.dmg) | [Mac 中文 PDF](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-zh.pdf) |
 
 > **Mac 公开测试版**仅支持 Apple 芯片及 macOS 15 或更高版本，不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证，系统可能阻止打开。遇到拦截请停止安装，保留系统安全保护并查看 [Apple 说明](https://support.apple.com/zh-cn/102445)。
 
@@ -15,7 +15,7 @@
 
 **把 1688 货源整理成可发布的国际站商品。批量采集后，在同一个工作台处理图片与英文资料、核对售价、提交发布并跟进审核结果。**
 
-[图文使用指南](docs/USER-GUIDE.md) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009) · [版本历史](#版本更新历史)
+[图文使用指南](docs/USER-GUIDE.md) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010) · [版本历史](#版本更新历史)
 
 同一伍通账号在两端共用套餐和额度。商品资料保存在本机，换机请先备份，再在新设备首页用「导入数据」恢复并核对。
 
@@ -93,6 +93,7 @@
 ## AI 服务与平台授权
 
 - 支持使用自己的 Codex CLI 登录通道，或自行配置已获授权的 OpenAI / 兼容 API。首次使用相应通道时，阅读风险说明并保存连接。
+- Windows V0.3.6 新增腾讯 WorkBuddy、Google Antigravity、火山方舟 ArkCLI、阿里云百炼、MiniMax CLI 和 DeepSeek Harness。[查看接入方法和任务范围](docs/USER-GUIDE.md#cli-036)。新增通道已做离线测试，实际可用模型以个人账号权限为准。
 - 实际可用模型、调用成本、模型权限、地区和服务可用性由对应 AI 服务商决定。AI 费用不在软件套餐内；使用者应遵守对应服务的条款。
 - 国际站发品使用商家有权操作的店铺及平台批准的应用权限。进入首页「店铺 API 申请」指南，按官方平台要求申请，随后在设置中连接店铺。
 - AI 输出需要人工核对。请确认使用的供应商图片、商品资料和品牌信息拥有合法使用权限。平台最终审核以平台结果为准。
@@ -144,6 +145,8 @@
 
 ## 版本更新历史
 
+**2026 年 12 月 20 日 · Windows V0.3.6**　新增六个 CLI 通道，可分通道保存文字和生图模型。已有 V0.3.5 采集扩展的用户无需重装扩展。[发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010)
+
 **2026 年 12 月 16 日 · V0.3.5 Mac 公开测试版**　支持 Apple 芯片的 Mac。安装前请查看 [Mac 指南第 2 页](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-zh.pdf)。
 
 **2026 年 12 月 14 日 · V0.3.5。** 首页和工作台读取更快。采集时检查规格是否完整，核价时提醒异常采购价。[发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.5-b0009)
@@ -162,6 +165,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
+| V0.3.6 | 新增六个 CLI 通道与独立模型设置 | Windows 正式版 |
 | V0.3.5 | 读取提速、规格完整性检查和采购价异常提醒 | Windows 正式版 · Mac 公开测试版 |
 | V0.3.3 | 早鸟活动海报可离线查看 | 已正式发布 |
 | V0.3.2 | 新安装向导、独立资料目录、账户活动海报 | 已正式发布 |
