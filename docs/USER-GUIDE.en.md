@@ -6,7 +6,7 @@
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-This guide follows the practical listing workflow in Windows V0.3.6 / Mac V0.3.5. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. Screenshots and PDF guides show V0.3.5.
+This guide follows the practical listing workflow in Windows V0.3.6 / Mac V0.3.6. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. Screenshots and PDF guides show V0.3.5.
 
 ![End-to-end workflow](../assets/posters/flow-en.png)
 
@@ -16,7 +16,7 @@ This guide follows the practical listing workflow in Windows V0.3.6 / Mac V0.3.5
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
-1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/Wutong-0.3.5-macOS-arm64-beta.dmg).
+1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.6-b0010/Wutong-0.3.6-macOS-arm64-beta.dmg).
 2. Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications.
 3. Wutong opens Home in a local browser. To reopen it, choose 打开首页 from the Wutong menu bar icon. Use Chrome or Edge for the collector. Try one product before starting a batch.
 
@@ -111,7 +111,9 @@ A category profile (`主结构`) is a repeatable merchant-defined rule set for p
 
 <a id="cli-036"></a>
 
-### Six additional CLI options in Windows V0.3.6
+### Six additional CLI options in V0.3.6 on Windows and Mac
+
+**Mac users** — If a command works in Terminal but the app cannot find it, run `command -v bl` for Bailian and enter the absolute executable path in the 程序路径 (Program Path) field. For other tools, substitute the command listed below.
 
 Install the provider’s command-line tool and sign in or configure access as required. The desktop app alone may not include the command.
 

@@ -5,7 +5,7 @@
 | Platform | Download | Quick start |
 | --- | --- | --- |
 | Windows V0.3.6 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.6-b0010/wutong-setup-V0.3.6-b0010.exe) | [Windows PDF in Chinese](docs/Wutong-Listing-Center-V0.3.5-Guide-zh.pdf) |
-| Mac V0.3.5 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.5-b0009/Wutong-0.3.5-macOS-arm64-beta.dmg) | [Mac PDF in English](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) |
+| Mac V0.3.6 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.6-b0010/Wutong-0.3.6-macOS-arm64-beta.dmg) | [Mac PDF in English](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) |
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
@@ -93,7 +93,7 @@ Upgrading an older collector? Copy the V0.3.5 extension files from Home into the
 ## AI services and platform authorization
 
 - Use your own authorized Codex CLI sign-in or configured OpenAI / compatible API. Read the risk notice and save the connection for the selected AI channel.
-- Windows V0.3.6 adds WorkBuddy, Google Antigravity, ArkCLI, Bailian, MiniMax CLI and DeepSeek Harness. [Setup and task support](docs/USER-GUIDE.en.md#cli-036). The integrations were tested offline. Account access may vary.
+- V0.3.6 on Windows and Mac adds WorkBuddy, Google Antigravity, ArkCLI, Bailian, MiniMax CLI and DeepSeek Harness. [Setup and task support](docs/USER-GUIDE.en.md#cli-036). The integrations were tested offline. Account access may vary.
 - Model availability, permissions, region, pricing and service availability depend on the AI provider. The software plan does not include third-party AI fees; comply with the provider's terms.
 - Publishing requires a store you are authorized to manage and application permissions approved by Alibaba.com. The Home store API guide explains the application and connection steps.
 - Review generated results manually. Use supplier images, product information and brands only with appropriate rights. The platform makes the final review and listing decision.
@@ -145,7 +145,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
-**December 20, 2026 · Windows V0.3.6** Six additional CLI integrations and per-tool model settings. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010)
+**December 20, 2026 · V0.3.6 for Windows and Mac (public beta on Mac)** Six additional CLI integrations and per-tool model settings. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010)
 
 **December 16, 2026 · V0.3.5 Mac public beta** for Apple silicon. Read page 2 of the [Mac guide](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) before installing.
 
@@ -165,7 +165,7 @@ Already using the 1688 collector? Save V0.3.5 from the Home page, copy its files
 
 | Version | Highlights | Status |
 | --- | --- | --- |
-| V0.3.6 | Six CLI integrations and model profiles | Windows stable |
+| V0.3.6 | Six CLI integrations and model profiles | Windows stable · Mac public beta |
 | V0.3.5 | Faster loading, variant checks and purchase price warnings | Windows stable · Mac public beta |
 | V0.3.3 | Bundled early-bird poster with offline viewing | Released |
 | V0.3.2 | Separate app and data folders, optional shortcut and launch, and offers in Account & Plans | Released |
