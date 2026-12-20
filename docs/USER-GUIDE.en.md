@@ -2,11 +2,11 @@
 
 # Wutong Trade Assistant · Illustrated listing guide
 
-[Mac quick start (English PDF)](Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) · [Windows guide (Chinese PDF)](Wutong-Listing-Center-V0.3.5-Guide-zh.pdf)
+[Mac quick start (English PDF)](Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) · [Windows guide (Chinese PDF)](Wutong-Listing-Center-V0.3.7-Guide-zh.pdf)
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-This guide follows the practical listing workflow in Windows V0.3.6 / Mac V0.3.6. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. Screenshots and PDF guides show V0.3.5.
+This guide follows the practical listing workflow in Windows V0.3.7 / Mac V0.3.7. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. The Windows PDF includes a V0.3.7 update page. Screenshots and the Mac PDF show V0.3.5.
 
 ![End-to-end workflow](../assets/posters/flow-en.png)
 
@@ -16,7 +16,7 @@ This guide follows the practical listing workflow in Windows V0.3.6 / Mac V0.3.6
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
-1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.6-b0010/Wutong-0.3.6-macOS-arm64-beta.dmg).
+1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/Wutong-0.3.7-macOS-arm64-beta.dmg).
 2. Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications.
 3. Wutong opens Home in a local browser. To reopen it, choose 打开首页 from the Wutong menu bar icon. Use Chrome or Edge for the collector. Try one product before starting a batch.
 
@@ -26,7 +26,7 @@ Your account, plan and credits work on both platforms. Product files stay on eac
 
 ### Windows stable
 
-Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.6-b0010/wutong-setup-V0.3.6-b0010.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
+Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-setup-V0.3.7-b0011.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.7-b0011). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
 
 ### Sign in on either platform
 
@@ -66,7 +66,7 @@ Account & Plans initially displays locally cached information. Use Refresh Statu
 
 ## 03. Install the collector extension
 
-> Already using the 1688 collector? Save V0.3.5 from the Home page, copy its files into the original extension folder, replace matching files, reload the extension in your browser and refresh the workbench and product pages.
+> **Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-1688-V0.3.7.zip) to V0.3.7.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs, then collect any previously rejected items again.
 
 Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
@@ -79,7 +79,7 @@ Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
 **Ready when:** Home shows the collector extension as connected. If not, verify installation, pairing, sign-in and the browser being used.
 
-A functioning extension does not need to be reloaded after every desktop update. Only reload a new version when Wutong indicates that an extension update is required.
+For this release, check that only one collector is enabled and that its version is 0.3.7.
 
 On a signed-in 1688 product detail page, click **添加采集** to add the link to the current batch. Drag the round Wutong mark to move the control. Its badge shows the number of links in that batch; adding the same link again does not increase it.
 
@@ -110,27 +110,31 @@ A category profile (`主结构`) is a repeatable merchant-defined rule set for p
 3. Check the connection. Under Models & Efficiency (`模型与效率`), select available text/image models and parallelism suitable for your account permissions, quota and network conditions.
 
 <a id="cli-036"></a>
+<a id="ai-037"></a>
 
-### Six additional CLI options in V0.3.6 on Windows and Mac
+### V0.3.7 · Use one provider for English copy and product images
 
-**Mac users** — If a command works in Terminal but the app cannot find it, run `command -v bl` for Bailian and enter the absolute executable path in the 程序路径 (Program Path) field. For other tools, substitute the command listed below.
+If you used Bailian CLI or DeepSeek Harness, choose another provider under Settings → AI Connection. Wutong will not switch providers automatically.
 
-Install the provider’s command-line tool and sign in or configure access as required. The desktop app alone may not include the command.
+**Local tools**　Install and authorize the command-line tool first. A desktop app alone may not include it. Codex CLI remains available. The four tools below support text and reference-based image generation. AI image review is unavailable for these four tools.
 
-| Connection | Command | Tasks in this version |
+| Provider | Command | Check before use |
 | --- | --- | --- |
-| Tencent WorkBuddy | codebuddy | Text |
-| Google Antigravity | agy | Text |
-| Volcengine ArkCLI | arkcli | Text and reference-image editing |
-| Alibaba Cloud Bailian | bl | Text and reference-image editing |
-| MiniMax CLI | mmx | Text and reference-image editing (H3) |
-| DeepSeek Harness | dsh | Text |
+| Tencent WorkBuddy | `codebuddy` | Sign in to WorkBuddy Code and check ImageGen access. For npm on Windows, enter the full path to `codebuddy.cmd` if needed. |
+| Google Antigravity | `agy` | Sign in to the CLI and check access to the built-in image generator. |
+| Volcengine ArkCLI | `arkcli` | Configure text and Seedream under one account. Check endpoint IDs and billing settings. |
+| MiniMax CLI | `mmx` | Use a mainland China account with text and MiniMax-H3-Image editing access. |
 
-1. Under Settings → AI Connection, choose a tool and save. Use 检查程序 to check that the tool starts. If it cannot be found, check the local executable path.
-2. Under Models & Efficiency, select Economy, Balanced or High Quality, choose a model ID, or keep the CLI default. Never put a secret in a model ID field. The app saves each tool’s choices separately.
-3. Try one product first. Deselect image tasks for text-only tools. None of these six integrations supports AI image review yet. Confirm that you may share the product data with your provider. Requests may incur charges.
+1. Save the connection and click Check Program (检查程序). This checks local startup only. On Mac, use `command -v arkcli` or the relevant command and enter the returned path if needed.
+2. Under Models & Efficiency, choose a preset or keep the tool default. Never enter a key in a model ID field.
+3. Try one authorized product. Generate its English title, then click AI 一下 on one image. Check the results and charges before processing a batch. After a timeout, check the provider’s task history before retrying.
 
-**Verification scope**　The new integrations were tested offline. Local checks and model suggestions do not verify account access. Availability and cost depend on the tool version, account and provider terms.
+**API**　Select API and your provider under Settings → AI Connection. OpenAI and compatible interfaces remain available. Two new integrations are experimental. Offline tests do not establish end-to-end operation with live API keys. A web sign-in does not grant API access.
+
+- **Volcengine Ark (Doubao)**　Enter an Ark API key and verify access to the text, image generation and image review models.
+- **SiliconFlow**　Enter a SiliconFlow API key. When using Kolors, Wutong combines multiple references into one sheet. Review color and detail carefully.
+
+Save and check the connection. Your provider may bill each task separately. A listed model does not guarantee access or free usage.
 
 ![AI connection settings](../assets/screenshots/ai-connection.png)
 
@@ -174,6 +178,8 @@ Source data is limited to information available on the product page. Confirm sup
 AI output is a draft, not verified fact. Do not invent materials, dimensions, certifications, stock, lead times, after-sales promises or brand information. You may skip AI completely and edit manually.
 
 ## 08. Review all sections, calculate prices and save
+
+Variants can have different costs. Wutong calculates USD prices per variant and does not fill gaps with the lowest price. Same-cost items can still use quantity tiers. In 交易信息 → 计算方式, check the minimum order, purchase unit and sales unit. Confirm missing costs with the supplier and enter them for the matching variant or collect the item again. Review cost changes and manually edited prices before publishing.
 
 | Section in the workspace | Review checklist |
 | --- | --- |
@@ -244,7 +250,7 @@ From Home, make an all-store backup (`导出数据`) and store it securely. Inst
 
 **Mac public beta** — Save edits and wait for collection, AI and publishing to finish. Select 导出数据 (Export Data) on Home to back up your workspace. Choose 退出伍通外贸助手 (Quit) in the menu bar. Get the new DMG from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases), check compatibility and manually replace Wutong.app in Applications.
 
-**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. A working collector extension does not need to be reinstalled each time.
+**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. Update the collector to V0.3.7 as described above.
 
 ![Software Update](../assets/screenshots/software-update.png)
 
