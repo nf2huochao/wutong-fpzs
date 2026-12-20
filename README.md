@@ -4,8 +4,8 @@
 
 | 平台与版本 | 下载安装包 | 新手指南 |
 | --- | --- | --- |
-| Windows V0.3.7 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-setup-V0.3.7-b0011.exe) | [Windows 中文 PDF](docs/Wutong-Listing-Center-V0.3.7-Guide-zh.pdf) |
-| Mac V0.3.7 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/Wutong-0.3.7-macOS-arm64-beta.dmg) | [Mac 中文 V0.3.5 PDF](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-zh.pdf) |
+| Windows V0.3.8 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-setup-V0.3.8-b0012.exe) | [Windows 中文 PDF](docs/Wutong-Listing-Center-V0.3.7-Guide-zh.pdf) |
+| Mac V0.3.8 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/Wutong-0.3.8-macOS-arm64-beta.dmg) | [Mac 中文 V0.3.5 PDF](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-zh.pdf) |
 
 > **Mac 公开测试版**仅支持 Apple 芯片及 macOS 15 或更高版本，不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证，系统可能阻止打开。遇到拦截请停止安装，保留系统安全保护并查看 [Apple 说明](https://support.apple.com/zh-cn/102445)。
 
@@ -15,7 +15,7 @@
 
 **把 1688 货源整理成可发布的国际站商品。批量采集后，在同一个工作台处理图片与英文资料、核对售价、提交发布并跟进审核结果。**
 
-[图文使用指南](docs/USER-GUIDE.md) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.7-b0011) · [版本历史](#版本更新历史)
+[图文使用指南](docs/USER-GUIDE.md) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012) · [版本历史](#版本更新历史)
 
 同一伍通账号在两端共用套餐和额度。商品资料保存在本机，换机请先备份，再在新设备首页用「导入数据」恢复并核对。
 
@@ -88,7 +88,7 @@
 3. 启用开发人员模式，选择「加载已解压的扩展程序」，选中包含 `manifest.json` 的完整扩展目录。
 4. 启动伍通、登录伍通账户，按软件内指南复制扩展配对码，在插件中配对。然后打开已登录的 1688 商品详情页。
 
-**V0.3.7 请同步更新桌面软件和 [1688 采集扩展](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-1688-V0.3.7.zip)。** 解压后将文件复制到原扩展目录，替换同名文件。打开 Chrome 或 Edge 的扩展管理页，点「重新加载」，再刷新工作台和已打开的 1688 商品页。保留原目录可以沿用原配对。之前因不同价采集失败的商品，请重新采集。
+**V0.3.8 请同步更新桌面软件和 [1688 采集扩展](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-1688-V0.3.8.zip)。** 解压后将文件复制到原扩展目录，替换同名文件。打开 Chrome 或 Edge 的扩展管理页，点「重新加载」，再刷新工作台和已打开的 1688 商品页。保留原目录可以沿用原配对。
 
 ## AI 服务与平台授权
 
@@ -145,6 +145,8 @@
 
 ## 版本更新历史
 
+**V0.3.8 · Windows 正式版、Mac 公开测试版** 修复已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012)
+
 **V0.3.7 · Windows 正式版、Mac 公开测试版**　WorkBuddy 和 Antigravity 新增参考图生图，新增火山方舟和硅基流动 API 试用。请同步升级 V0.3.7 扩展，支持不同规格分别核价、补录缺价和复核成本变动。[发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.7-b0011)
 
 **2026 年 12 月 20 日 · V0.3.6（Windows 正式版、Mac 公开测试版）**　新增六个 CLI 通道，可分通道保存文字和生图模型。已有 V0.3.5 采集扩展的用户无需重装扩展。[发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010)
@@ -167,6 +169,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
+| V0.3.8 | 修复已知问题。 | Windows 正式版 · Mac 公开测试版 |
 | V0.3.7 | 多规格独立报价、缺价补录、卖点校验与 AI 通道更新 | Windows 正式版 · Mac 公开测试版 |
 | V0.3.6 | 新增六个 CLI 通道与独立模型设置 | Windows 正式版 · Mac 公开测试版 |
 | V0.3.5 | 读取提速、规格完整性检查和采购价异常提醒 | Windows 正式版 · Mac 公开测试版 |

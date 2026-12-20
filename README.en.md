@@ -4,8 +4,8 @@
 
 | Platform | Download | Quick start |
 | --- | --- | --- |
-| Windows V0.3.7 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-setup-V0.3.7-b0011.exe) | [Windows PDF in Chinese](docs/Wutong-Listing-Center-V0.3.7-Guide-zh.pdf) |
-| Mac V0.3.7 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/Wutong-0.3.7-macOS-arm64-beta.dmg) | [Mac V0.3.5 PDF in English](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) |
+| Windows V0.3.8 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-setup-V0.3.8-b0012.exe) | [Windows PDF in Chinese](docs/Wutong-Listing-Center-V0.3.7-Guide-zh.pdf) |
+| Mac V0.3.8 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/Wutong-0.3.8-macOS-arm64-beta.dmg) | [Mac V0.3.5 PDF in English](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) |
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
@@ -15,7 +15,7 @@
 
 **Prepare Alibaba.com listings from 1688 products. Collect in batches, edit images and English copy, check prices, publish and track review results in one workspace.**
 
-[Illustrated user guide](docs/USER-GUIDE.en.md) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.7-b0011) · [Version history](#version-history)
+[Illustrated user guide](docs/USER-GUIDE.en.md) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012) · [Version history](#version-history)
 
 Your account, plan and credits work on both platforms. Product files stay on each computer. To move them, back up first, then use 导入数据 (Import Data) on the new computer and check the results.
 
@@ -88,7 +88,7 @@ On a signed-in 1688 product detail page, click **添加采集** to add the link 
 3. Enable Developer mode, choose Load unpacked, and select the full folder containing `manifest.json`.
 4. Launch Wutong and sign in. Copy the extension pairing code using the in-app guide and pair the extension. Open a signed-in 1688 product page.
 
-**Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-1688-V0.3.7.zip) to V0.3.7.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs, then collect any previously rejected items again.
+**Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-1688-V0.3.8.zip) to V0.3.8.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs.
 
 ## AI services and platform authorization
 
@@ -145,6 +145,8 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
+**V0.3.8 · Windows stable and Mac public beta** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012)
+
 **V0.3.7 · Windows stable and Mac public beta** WorkBuddy and Antigravity gain reference-based image generation. Adds experimental Ark and SiliconFlow APIs. Update the collector to V0.3.7 for per-variant pricing, missing costs and cost change checks. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.7-b0011)
 
 **December 20, 2026 · V0.3.6 for Windows and Mac (public beta on Mac)** Six additional CLI integrations and per-tool model settings. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.6-b0010)
@@ -167,6 +169,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 | Version | Highlights | Status |
 | --- | --- | --- |
+| V0.3.8 | Fixed known issues. | Windows stable · Mac public beta |
 | V0.3.7 | Variant pricing, missing costs, text checks and AI updates | Windows stable · Mac public beta |
 | V0.3.6 | Six CLI integrations and model profiles | Windows stable · Mac public beta |
 | V0.3.5 | Faster loading, variant checks and purchase price warnings | Windows stable · Mac public beta |

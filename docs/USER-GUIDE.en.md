@@ -6,7 +6,7 @@
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-This guide follows the practical listing workflow in Windows V0.3.7 / Mac V0.3.7. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. The Windows PDF includes a V0.3.7 update page. Screenshots and the Mac PDF show V0.3.5.
+This guide follows the practical listing workflow in Windows V0.3.8 / Mac V0.3.8. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. The Windows PDF includes a V0.3.8 update page. Screenshots and the Mac PDF show V0.3.5.
 
 ![End-to-end workflow](../assets/posters/flow-en.png)
 
@@ -16,7 +16,7 @@ This guide follows the practical listing workflow in Windows V0.3.7 / Mac V0.3.7
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
-1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/Wutong-0.3.7-macOS-arm64-beta.dmg).
+1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/Wutong-0.3.8-macOS-arm64-beta.dmg).
 2. Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications.
 3. Wutong opens Home in a local browser. To reopen it, choose 打开首页 from the Wutong menu bar icon. Use Chrome or Edge for the collector. Try one product before starting a batch.
 
@@ -26,7 +26,7 @@ Your account, plan and credits work on both platforms. Product files stay on eac
 
 ### Windows stable
 
-Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-setup-V0.3.7-b0011.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.7-b0011). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
+Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-setup-V0.3.8-b0012.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
 
 ### Sign in on either platform
 
@@ -66,7 +66,7 @@ Account & Plans initially displays locally cached information. Use Refresh Statu
 
 ## 03. Install the collector extension
 
-> **Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.7-b0011/wutong-1688-V0.3.7.zip) to V0.3.7.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs, then collect any previously rejected items again.
+> **Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-1688-V0.3.8.zip) to V0.3.8.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs.
 
 Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
@@ -79,7 +79,7 @@ Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
 **Ready when:** Home shows the collector extension as connected. If not, verify installation, pairing, sign-in and the browser being used.
 
-For this release, check that only one collector is enabled and that its version is 0.3.7.
+For this release, check that only one collector is enabled and that its version is 0.3.8.
 
 On a signed-in 1688 product detail page, click **添加采集** to add the link to the current batch. Drag the round Wutong mark to move the control. Its badge shows the number of links in that batch; adding the same link again does not increase it.
 
@@ -112,7 +112,7 @@ A category profile (`主结构`) is a repeatable merchant-defined rule set for p
 <a id="cli-036"></a>
 <a id="ai-037"></a>
 
-### V0.3.7 · Use one provider for English copy and product images
+### V0.3.8 · Use one provider for English copy and product images
 
 If you used Bailian CLI or DeepSeek Harness, choose another provider under Settings → AI Connection. Wutong will not switch providers automatically.
 
@@ -250,7 +250,7 @@ From Home, make an all-store backup (`导出数据`) and store it securely. Inst
 
 **Mac public beta** — Save edits and wait for collection, AI and publishing to finish. Select 导出数据 (Export Data) on Home to back up your workspace. Choose 退出伍通外贸助手 (Quit) in the menu bar. Get the new DMG from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases), check compatibility and manually replace Wutong.app in Applications.
 
-**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. Update the collector to V0.3.7 as described above.
+**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. Update the collector to V0.3.8 as described above.
 
 ![Software Update](../assets/screenshots/software-update.png)
 
