@@ -2,11 +2,11 @@
 
 # Wutong Trade Assistant · Illustrated listing guide
 
-[Mac quick start (English PDF)](Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) · [Windows guide (Chinese PDF)](Wutong-Listing-Center-V0.3.7-Guide-zh.pdf)
+[Mac quick start (English PDF)](Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) · [Windows guide (V0.3.7, Chinese PDF)](Wutong-Listing-Center-V0.3.7-Guide-zh.pdf)
 
 [Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
 
-This guide follows the practical listing workflow in Windows V0.3.8 / Mac V0.3.8. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. The Windows PDF includes a V0.3.8 update page. Screenshots and the Mac PDF show V0.3.5.
+This guide follows the practical listing workflow in Windows V0.3.9 / Mac V0.3.9. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. The Windows PDF includes a V0.3.7 update page. See this online guide for the latest changes. Screenshots and the Mac PDF show V0.3.5.
 
 ![End-to-end workflow](../assets/posters/flow-en.png)
 
@@ -16,7 +16,7 @@ This guide follows the practical listing workflow in Windows V0.3.8 / Mac V0.3.8
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
-1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/Wutong-0.3.8-macOS-arm64-beta.dmg).
+1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/Wutong-0.3.9-macOS-arm64-beta.dmg).
 2. Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications.
 3. Wutong opens Home in a local browser. To reopen it, choose 打开首页 from the Wutong menu bar icon. Use Chrome or Edge for the collector. Try one product before starting a batch.
 
@@ -26,7 +26,7 @@ Your account, plan and credits work on both platforms. Product files stay on eac
 
 ### Windows stable
 
-Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-setup-V0.3.8-b0012.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
+Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-setup-V0.3.9-b0013.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
 
 ### Sign in on either platform
 
@@ -66,7 +66,7 @@ Account & Plans initially displays locally cached information. Use Refresh Statu
 
 ## 03. Install the collector extension
 
-> **Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.8-b0012/wutong-1688-V0.3.8.zip) to V0.3.8.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs.
+> **Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-1688-V0.3.9.zip) to V0.3.9.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs.
 
 Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
@@ -79,7 +79,7 @@ Open the 1688 extension installation guide on Home (`扩展安装指南`).
 
 **Ready when:** Home shows the collector extension as connected. If not, verify installation, pairing, sign-in and the browser being used.
 
-For this release, check that only one collector is enabled and that its version is 0.3.8.
+For this release, check that only one collector is enabled and that its version is 0.3.9.
 
 On a signed-in 1688 product detail page, click **添加采集** to add the link to the current batch. Drag the round Wutong mark to move the control. Its badge shows the number of links in that batch; adding the same link again does not increase it.
 
@@ -103,6 +103,13 @@ Wutong publishes through approved Alibaba.com application interfaces. Use a merc
 
 A category profile (`主结构`) is a repeatable merchant-defined rule set for products in a particular store and category. AI is optional; settings can be prepared manually.
 
+### Keep categories separate
+
+1. Under Settings → Category profiles, create a separate profile for each category, such as hotel beds and artificial flowers. Choose the store's international marketplace category. The product group is optional. Use the full path for duplicate group names.
+2. Check the sales unit, minimum order quantity, and volume discounts. Enter 50 = 5 for 5% off from 50 sales units, or leave it blank for no discount. SKU-specific pricing does not stack with volume discounts.
+3. If you buy by the piece and sell sets of two, enter 0.5 sets per piece in Trade information → Calculation. At CNY 70 per piece, a set costs CNY 140. The unit glossary affects English wording only.
+4. For older products assigned to the wrong category, select the correct profile and choose Apply current profile under Workbench → Product category → Status / Actions. Read the prompt and review manual changes, especially photos, descriptions, and prices.
+
 ### Configure AI
 
 1. Open Settings → AI Connection (`AI 连接`). Select your authorized CLI or API provider and fill in the required settings.
@@ -112,7 +119,7 @@ A category profile (`主结构`) is a repeatable merchant-defined rule set for p
 <a id="cli-036"></a>
 <a id="ai-037"></a>
 
-### V0.3.8 · Use one provider for English copy and product images
+### V0.3.9 · Use one provider for English copy and product images
 
 If you used Bailian CLI or DeepSeek Harness, choose another provider under Settings → AI Connection. Wutong will not switch providers automatically.
 
@@ -250,7 +257,7 @@ From Home, make an all-store backup (`导出数据`) and store it securely. Inst
 
 **Mac public beta** — Save edits and wait for collection, AI and publishing to finish. Select 导出数据 (Export Data) on Home to back up your workspace. Choose 退出伍通外贸助手 (Quit) in the menu bar. Get the new DMG from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases), check compatibility and manually replace Wutong.app in Applications.
 
-**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. Update the collector to V0.3.8 as described above.
+**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. Update the collector to V0.3.9 as described above.
 
 ![Software Update](../assets/screenshots/software-update.png)
 
