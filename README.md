@@ -9,7 +9,7 @@
 
 > **Mac 公开测试版**仅支持 Apple 芯片及 macOS 15 或更高版本，不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证，系统可能阻止打开。遇到拦截请停止安装，保留系统安全保护并查看 [Apple 说明](https://support.apple.com/zh-cn/102445)。
 
-![伍通外贸助手：从采集到发布，一站式外贸发品](assets/posters/hero-zh.png)
+![伍通外贸助手：从采集到发布，一站式外贸发品](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/hero-zh.png)
 
 **把 1688 货源整理成可发布的国际站商品。批量采集后，在同一个工作台处理图片与英文资料、核对售价、提交发布并跟进审核结果。**
 
@@ -21,7 +21,7 @@
 
 ## 真实痛点
 
-![在商品工作台核对 1688 商品资料、详情图与公司模板](assets/posters/pain-zh.png)
+![在商品工作台核对 1688 商品资料、详情图与公司模板](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/pain-zh.png)
 
 外贸发品不是简单复制商品链接。供应商信息往往分散，英文商品内容需要重整，规格、价格、图片和平台审核都需要核对。一批一批重复操作时，缺项、规则不一致和整改往返都会增加工作量。
 
@@ -40,7 +40,7 @@
 
 ## 核心功能
 
-![AI 配置中心和主结构规则。CLI 支持 WorkBuddy、Antigravity、Codex、Claude Code、火山方舟、MiniMax、OpenCode。内置 API 包括火山方舟、阿里云智能抠图、硅基流动、DeepSeek、OpenAI、TeamoRouter、Google Gemini、阿里云百炼和腾讯云 TokenHub。可另行添加 OpenRouter、Kimi、智谱等兼容服务。](assets/posters/features-zh.png)
+![AI 配置中心和主结构规则。CLI 支持 WorkBuddy、Antigravity、Codex、Claude Code、火山方舟、MiniMax、OpenCode。内置 API 包括火山方舟、阿里云智能抠图、硅基流动、DeepSeek、OpenAI、TeamoRouter、Google Gemini、阿里云百炼和腾讯云 TokenHub。可另行添加 OpenRouter、Kimi、智谱等兼容服务。](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/features-zh.png)
 
 | 核心模块 | 功能说明 |
 | --- | --- |
@@ -59,7 +59,7 @@
 
 ## 发品流程
 
-![批量采集 1688 商品 → 整理图文 → 核对规格、售价和图片并保存 → 提交国际站发布并跟进审核](assets/posters/flow-zh.png)
+![批量采集 1688 商品 → 整理图文 → 核对规格、售价和图片并保存 → 提交国际站发布并跟进审核](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/flow-zh.png)
 
 首次使用先[连接店铺并创建主结构](docs/USER-GUIDE.md#store)。发布前请核对商品和售价，平台受理后扣额，提交失败不扣额。[查看完整步骤](docs/USER-GUIDE.md#collect)
 
@@ -113,7 +113,7 @@
 
 ## 关于伍通外贸系列软件
 
-![伍通外贸系列软件：现阶段发品中心，下一阶段 DSH-AI 外贸工作台（概念界面）](assets/posters/series-zh.png)
+![伍通外贸系列软件：现阶段发品中心，下一阶段 DSH-AI 外贸工作台（概念界面）](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/series-zh.png)
 
 伍通外贸系列软件正在逐步开发。发品中心已发布。下一阶段计划上线**伍通 DeepSeek Harness-AI 外贸工作台（伍通 DSH-AI 外贸工作台）**，在 DSH 平台探索更加全面的 AI 外贸经营中心。概念界面及计划不构成已经上线的功能承诺，具体功能与上线时间以正式公告为准。
 

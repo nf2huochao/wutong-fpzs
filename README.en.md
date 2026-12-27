@@ -9,7 +9,7 @@
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
-![Wutong Trade Assistant: From sourcing to global listings in one workspace](assets/posters/hero-en.png)
+![Wutong Trade Assistant: From sourcing to global listings in one workspace](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/hero-en.png)
 
 **Prepare Alibaba.com listings from 1688 products. Collect in batches, edit images and English copy, check prices, publish and track review results in one workspace.**
 
@@ -21,7 +21,7 @@ Screenshots show the Chinese-language app with demonstration products, accounts 
 
 ## Real pain points
 
-![Check original 1688 data, product detail images and company template content in the workspace](assets/posters/pain-en.png)
+![Check original 1688 data, product detail images and company template content in the workspace](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/pain-en.png)
 
 International listing involves more than copying a product link. Supplier information is scattered; English content, images, specifications, prices and platform review all need attention. Repeated batches increase the cost of missing data, inconsistent rules and revision work.
 
@@ -40,7 +40,7 @@ Sign in with an email verification code. Eligible accounts may claim 10 free lis
 
 ## Core capabilities
 
-![AI settings and category rules. CLI tools include WorkBuddy, Antigravity, Codex, Claude Code, ArkCLI, MiniMax and OpenCode. Built-in APIs include Volcengine Ark, Alibaba Cloud Aidge, SiliconFlow, DeepSeek, OpenAI, TeamoRouter, Google Gemini, Bailian and Tencent Cloud TokenHub. Add OpenRouter, Kimi or Zhipu AI as compatible services.](assets/posters/features-en.png)
+![AI settings and category rules. CLI tools include WorkBuddy, Antigravity, Codex, Claude Code, ArkCLI, MiniMax and OpenCode. Built-in APIs include Volcengine Ark, Alibaba Cloud Aidge, SiliconFlow, DeepSeek, OpenAI, TeamoRouter, Google Gemini, Bailian and Tencent Cloud TokenHub. Add OpenRouter, Kimi or Zhipu AI as compatible services.](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/features-en.png)
 
 | Module | What it does |
 | --- | --- |
@@ -59,7 +59,7 @@ The current workbench batch and pending additions can contain up to 50 products.
 
 ## Listing workflow
 
-![Collect 1688 products → Prepare content → Review SKUs, prices and photos and save → Publish on Alibaba.com and track the review](assets/posters/flow-en.png)
+![Collect 1688 products → Prepare content → Review SKUs, prices and photos and save → Publish on Alibaba.com and track the review](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/flow-en.png)
 
 Start by [connecting your store and creating a category profile](docs/USER-GUIDE.en.md#store). Check the product and price before submitting it. You use a listing credit when Alibaba.com accepts the submission. Failed submissions use none. [Step-by-step guide](docs/USER-GUIDE.en.md#collect)
 
@@ -113,7 +113,7 @@ Wutong is independently operated and is not an official Alibaba, 1688, OpenAI or
 
 ## About the Wutong trade software series
 
-![Wutong series roadmap: current listing center and the planned DSH-AI trade workspace concept](assets/posters/series-en.png)
+![Wutong series roadmap: current listing center and the planned DSH-AI trade workspace concept](https://cdn.jsdelivr.net/gh/nf2huochao/wutong-fpzs@10993e15047ef5c8b7981ebc4b6e94c83219195f/assets/posters/series-en.png)
 
 Wutong is gradually developing its trade software series. The Product Listing Center is available now. The next planned product is **Wutong DeepSeek Harness AI Trade Workspace (Wutong DSH-AI Trade Workspace)**, exploring a more comprehensive AI trade hub on the DSH platform. The concept is not a claim of released functionality; release timing and features are subject to official announcements.
 
