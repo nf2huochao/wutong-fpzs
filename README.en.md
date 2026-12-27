@@ -4,18 +4,16 @@
 
 | Platform | Download | Quick start |
 | --- | --- | --- |
-| Windows V0.3.9 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-setup-V0.3.9-b0013.exe) | [Windows V0.3.7 PDF in Chinese](docs/Wutong-Listing-Center-V0.3.7-Guide-zh.pdf) |
-| Mac V0.3.9 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/Wutong-0.3.9-macOS-arm64-beta.dmg) | [Mac V0.3.5 PDF in English](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) |
+| Windows V0.4.0 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe) | [Windows V0.4.0 PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-guide-V0.4.0.pdf) |
+| Mac V0.4.0 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/Wutong-0.4.0-macOS-arm64-beta.dmg) | [Mac installation and upgrades](docs/USER-GUIDE.en.md#mac) |
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
 ![Wutong Trade Assistant: From sourcing to global listings in one workspace](assets/posters/hero-en.png)
 
-## In one sentence
-
 **Prepare Alibaba.com listings from 1688 products. Collect in batches, edit images and English copy, check prices, publish and track review results in one workspace.**
 
-[Illustrated user guide](docs/USER-GUIDE.en.md) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013) · [Version history](#version-history)
+[User guide](docs/USER-GUIDE.en.md) · [Upgrade from an earlier version](docs/USER-GUIDE.en.md#upgrade) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035) · [Version history](#version-history)
 
 Your account, plan and credits work on both platforms. Product files stay on each computer. To move them, back up first, then use 导入数据 (Import Data) on the new computer and check the results.
 
@@ -23,7 +21,7 @@ Screenshots show the Chinese-language app with demonstration products, accounts 
 
 ## Real pain points
 
-![Common listing difficulties: scattered data, inconsistent content and hard-to-track results](assets/posters/pain-en.png)
+![Check original 1688 data, product detail images and company template content in the workspace](assets/posters/pain-en.png)
 
 International listing involves more than copying a product link. Supplier information is scattered; English content, images, specifications, prices and platform review all need attention. Repeated batches increase the cost of missing data, inconsistent rules and revision work.
 
@@ -42,58 +40,38 @@ Sign in with an email verification code. Eligible accounts may claim 10 free lis
 
 ## Core capabilities
 
-![Actual workspace screens: product images, details, store/category configuration and published listings](assets/posters/features-en.png)
+![AI settings and category rules. CLI tools include WorkBuddy, Antigravity, Codex, Claude Code, ArkCLI, MiniMax and OpenCode. Built-in APIs include Volcengine Ark, Alibaba Cloud Aidge, SiliconFlow, DeepSeek, OpenAI, TeamoRouter, Google Gemini, Bailian and Tencent Cloud TokenHub. Add OpenRouter, Kimi or Zhipu AI as compatible services.](assets/posters/features-en.png)
 
 | Module | What it does |
 | --- | --- |
 | Batch collection from 1688 | Read available titles, images, properties, pricing and SKUs from signed-in product pages; manage collection history and supplement missing data. |
 | Product workspace | Review and edit seven product sections, including images, properties, trade details and logistics; original supplier data is preserved separately. |
-| AI assistance | Prepare English titles, selling points, properties and images against product facts and category rules; select tasks, track progress and retry items. |
+| [AI settings](docs/USER-GUIDE.en.md#ai) | Draft rules with Codex or Claude Code. Claude Code alone cannot translate or generate images in the workspace. The pay-as-you-go option lets you choose separate models for text, image generation and background removal. Wutong estimates the cost per product using available prices. |
+| [Category rules](docs/USER-GUIDE.en.md#rules) | Reuse one profile for similar products in the same store. Wutong retrieves required Alibaba.com attributes. Your primary AI uses a sample 1688 product to draft rules for content and attributes. Review them before reuse, and keep your reference images when revising rules. |
+| AI assistance | Prepare titles, selling points, attributes and images in batches. Other eligible tasks can continue when one fails. Restore an earlier image from generation history. |
 | Pricing rules | Calculate prices using procurement cost, exchange rate, quantity tiers and merchant rules; flag missing information and abnormal prices for review. |
-| Multiple stores and category profiles | Maintain parameters, generation rules, pricing rules and templates by store and category; generate initial rules with AI, edit manually or import/export JSON. |
+| Stores and profiles | Switch rules and templates by store and category. Fill in company information, pictures and FAQs from a template. |
 | Alibaba.com publishing | Distinguish unprocessed, processing, incomplete and ready products; submit listings and read the actual result. |
 | Published products | Search, paginate, inspect seven product sections and send multiple records back to the workspace for revision of the original listing ID; up to 50 rows/page and selections. |
 | Backup and migration | Back up all store product data, restore on another computer, and import/export category profiles. |
 
 The current workbench batch and pending additions can contain up to 50 products. AI is optional; merchants may complete the information manually.
 
-## End-to-end listing workflow
+## Listing workflow
 
-![10-step workflow: five initial setup steps and five recurring daily listing steps](assets/posters/flow-en.png)
+![Collect 1688 products → Prepare content → Review SKUs, prices and photos and save → Publish on Alibaba.com and track the review](assets/posters/flow-en.png)
 
-| First-time setup | Daily listing workflow |
-| --- | --- |
-| 01 Register and sign in | 06 Collect products in batches |
-| 02 Claim trial or purchase a plan | 07 Prepare product content with AI or manually |
-| 03 Install the collector extension | 08 Review and save product data |
-| 04 Connect an Alibaba.com store | 09 Submit listings to Alibaba.com |
-| 05 Configure AI and category profiles | 10 Review results and revise |
+Start by [connecting your store and creating a category profile](docs/USER-GUIDE.en.md#store). Check the product and price before submitting it. You use a listing credit when Alibaba.com accepts the submission. Failed submissions use none. [Step-by-step guide](docs/USER-GUIDE.en.md#collect)
 
-Reuse configured rules for subsequent batches. Select a step on Home to read its instructions. **Review product facts and prices before publishing. Credits are deducted when the platform accepts a listing; failed submissions do not consume credits, and corrections to items published by Wutong via Published Products use no further listing credit.**
+**Updating a listing**　Editing a Wutong listing under its original ID uses no additional listing credit. Updates to listings created elsewhere cost one credit per item when accepted by Alibaba.com. [Compare both options](docs/USER-GUIDE.en.md#edit)
 
-[Open the illustrated step-by-step guide →](docs/USER-GUIDE.en.md)
+## Collector extension
 
-### Existing listings and corrections
-
-Updates from Published Products (`已发布商品`) to listings previously published by this software use no additional listing credit. Edit Original Product (`修改原商品`) reads an existing listing from the authorized store. Importing it into the workspace is free. When the platform accepts an update to an external listing through this path, one credit is used per item. If the update receipt is lost and a follow-up check still cannot confirm the outcome, the charge is waived. The app keeps the record and prevents duplicate submissions.
-
-## Collector extension installation
-
-On a signed-in 1688 product detail page, click **添加采集** to add the link to the current batch. Drag the round Wutong mark to move the control. Its badge shows the number of links in that batch; adding the same link again does not increase it.
-
-![Actual in-app extension installation guide](assets/screenshots/extension-guide.png)
-
-1. In Home, save the 1688 collector folder to the desktop, or obtain and unzip the extension package through the installation guide.
-2. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge.
-3. Enable Developer mode, choose Load unpacked, and select the full folder containing `manifest.json`.
-4. Launch Wutong and sign in. Copy the extension pairing code using the in-app guide and pair the extension. Open a signed-in 1688 product page.
-
-**Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-1688-V0.3.9.zip) to V0.3.9.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs.
+- **Windows and Mac** · [Collector V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip) · [Installation and pairing](docs/USER-GUIDE.en.md#extension)
 
 ## AI services and platform authorization
 
-- Codex CLI, Tencent WorkBuddy, Google Antigravity, ArkCLI and MiniMax CLI support text and reference-based image generation. If you used Bailian CLI or DeepSeek Harness, choose another provider after upgrading.
-- OpenAI and compatible APIs remain available. Volcengine Ark and SiliconFlow are experimental. End-to-end verification with live keys is pending. [Setup and limits](docs/USER-GUIDE.en.md#ai-037)
+- Windows V0.4.0 supports 7 local command-line tools (CLIs) and 9 built-in API connections. Connect a CLI to have your primary AI draft rules. Use **Add other APIs** for additional OpenAI-compatible services. [Setup instructions](docs/USER-GUIDE.en.md#ai)
 - Model availability, permissions, region, pricing and service availability depend on the AI provider. The software plan does not include third-party AI fees; comply with the provider's terms.
 - Publishing requires a store you are authorized to manage and application permissions approved by Alibaba.com. The Home store API guide explains the application and connection steps.
 - Review generated results manually. Use supplier images, product information and brands only with appropriate rights. The platform makes the final review and listing decision.
@@ -145,6 +123,11 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
+**V0.4.0 · Windows stable, Mac public beta** Choose separate models for text, image generation and background removal in the new AI settings, and see a per-product estimate based on available prices. New profiles list the required Alibaba.com category attributes. A failed item no longer stops the rest of a batch. Restore earlier images and review changes before republishing. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035)
+
+<details>
+<summary>View earlier releases</summary>
+
 **V0.3.9 · Windows stable and Mac public beta** Set product groups, sales units, and volume discounts by category. Fixed an issue where unrelated products could inherit artificial flower categories, attributes, or content rules. Update the 1688 collector as well. Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013)
 
 **V0.3.8 · Windows stable and Mac public beta** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012)
@@ -171,6 +154,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 | Version | Highlights | Status |
 | --- | --- | --- |
+| V0.4.0 | New AI settings, required category attributes and image history. | Windows stable, Mac public beta |
 | V0.3.9 | Category-specific listing rules and pricing. Fixed known issues. | Windows stable · Mac public beta |
 | V0.3.8 | Fixed known issues. | Windows stable · Mac public beta |
 | V0.3.7 | Variant pricing, missing costs, text checks and AI updates | Windows stable · Mac public beta |
@@ -180,5 +164,7 @@ This is the public software distribution and update repository for Wutong Trade 
 | V0.3.2 | Separate app and data folders, optional shortcut and launch, and offers in Account & Plans | Released |
 | V0.3.1 | Home announcements, cached account details and local listing previews | Released |
 | V0.3.0 (b0005) | Listing center, batch collection, AI assistance, pricing, store/category profiles, publishing status and revision, email accounts and plans, collector extension, software updates and onboarding guides | Released |
+
+</details>
 
 Subsequent fixes within the same display version use distinct build identifiers. See [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) for the actual release date, build and change log.

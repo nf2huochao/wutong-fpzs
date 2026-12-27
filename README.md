@@ -4,18 +4,16 @@
 
 | 平台与版本 | 下载安装包 | 新手指南 |
 | --- | --- | --- |
-| Windows V0.3.9 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-setup-V0.3.9-b0013.exe) | [Windows 中文 V0.3.7 PDF](docs/Wutong-Listing-Center-V0.3.7-Guide-zh.pdf) |
-| Mac V0.3.9 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/Wutong-0.3.9-macOS-arm64-beta.dmg) | [Mac 中文 V0.3.5 PDF](docs/Wutong-Listing-Center-V0.3.5-Mac-Guide-zh.pdf) |
+| Windows V0.4.0 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe) | [Windows 中文 V0.4.0 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-guide-V0.4.0.pdf) |
+| Mac V0.4.0 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/Wutong-0.4.0-macOS-arm64-beta.dmg) | [Mac 安装与升级](docs/USER-GUIDE.md#mac) |
 
 > **Mac 公开测试版**仅支持 Apple 芯片及 macOS 15 或更高版本，不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证，系统可能阻止打开。遇到拦截请停止安装，保留系统安全保护并查看 [Apple 说明](https://support.apple.com/zh-cn/102445)。
 
 ![伍通外贸助手：从采集到发布，一站式外贸发品](assets/posters/hero-zh.png)
 
-## 一句话核心简介
-
 **把 1688 货源整理成可发布的国际站商品。批量采集后，在同一个工作台处理图片与英文资料、核对售价、提交发布并跟进审核结果。**
 
-[图文使用指南](docs/USER-GUIDE.md) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013) · [版本历史](#版本更新历史)
+[使用指南](docs/USER-GUIDE.md) · [从旧版升级](docs/USER-GUIDE.md#upgrade) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035) · [版本历史](#版本更新历史)
 
 同一伍通账号在两端共用套餐和额度。商品资料保存在本机，换机请先备份，再在新设备首页用「导入数据」恢复并核对。
 
@@ -23,7 +21,7 @@
 
 ## 真实痛点
 
-![真实痛点：信息分散、内容难统一、状态难跟踪；伍通用实际工作台衔接这些步骤](assets/posters/pain-zh.png)
+![在商品工作台核对 1688 商品资料、详情图与公司模板](assets/posters/pain-zh.png)
 
 外贸发品不是简单复制商品链接。供应商信息往往分散，英文商品内容需要重整，规格、价格、图片和平台审核都需要核对。一批一批重复操作时，缺项、规则不一致和整改往返都会增加工作量。
 
@@ -42,58 +40,38 @@
 
 ## 核心功能
 
-![真实工作台功能海报：商品图片、详情处理、店铺主结构与已发商品管理](assets/posters/features-zh.png)
+![AI 配置中心和主结构规则。CLI 支持 WorkBuddy、Antigravity、Codex、Claude Code、火山方舟、MiniMax、OpenCode。内置 API 包括火山方舟、阿里云智能抠图、硅基流动、DeepSeek、OpenAI、TeamoRouter、Google Gemini、阿里云百炼和腾讯云 TokenHub。可另行添加 OpenRouter、Kimi、智谱等兼容服务。](assets/posters/features-zh.png)
 
 | 核心模块 | 功能说明 |
 | --- | --- |
 | 1688 批量采集 | 从已登录的商品页读取可获得的标题、图片、属性、价格和 SKU；支持批量链接、历史记录与缺失资料补采。 |
 | 商品工作台 | 七大栏目查看和编辑商品，原始采集数据独立保留；主图、详情图、属性、交易与物流信息可逐项核对。 |
-| AI 辅助处理 | 按商品事实与主结构规则处理英文文案、属性、主图和详情图；支持批量选择、进度和按需重试。 |
+| [AI 配置中心](docs/USER-GUIDE.md#ai) | 可用 Codex 或 Claude Code 制定规则。单独使用 Claude Code 时，工作台无法翻译或生图。按量付费方案可分别选择文字、生图和抠图模型，按已知单价估算每件商品的费用。 |
+| [主结构规则](docs/USER-GUIDE.md#rules) | 选一件有代表性的 1688 商品，主 AI 结合国际站类目必填项，制定属性填写、文案和图片规则。确认后，同店同类商品可批量复用。修改规则时可保留范图。 |
+| AI 辅助处理 | 批量处理标题、卖点、属性和图片。单项失败时，其他可处理的商品继续运行。可从生成历史换回旧图。 |
 | 价格规则 | 按采购成本、汇率、阶梯数量与商家规则核算报价，提示缺项及异常售价，保留人工核对入口。 |
-| 多店铺、多主结构 | 按店铺、商品类目配置参数、生成规则、价格及模板，支持 AI 初版规则、手填和 JSON 配置导入导出。 |
+| 多店铺、多主结构 | 按店铺和类目切换规则及公司模板，自动填入公司简介、图片和常见问答。 |
 | 国际站发布 | 区分待处理、处理中、待完善和可提交发布；正式提交后读取平台实际结果，防止把受理误当上架。 |
 | 已发商品 | 查询、分页、查看七大项、选择多件商品返回工作台修改原编号；每页及同时选择最多 50 件。 |
 | 备份及恢复 | 全店换机备份与导入、主结构配置导入导出。 |
 
 商品工作台的本批资料与待加入商品合计最多 50 件；不要求必须调用 AI，商家可以手工完成商品资料。
 
-## 发品全流程
+## 发品流程
 
-![发品全流程海报：首次准备五步、日常发品五步](assets/posters/flow-zh.png)
+![批量采集 1688 商品 → 整理图文 → 核对规格、售价和图片并保存 → 提交国际站发布并跟进审核](assets/posters/flow-zh.png)
 
-| 首次准备 | 日常发品 |
-| --- | --- |
-| 01 注册与登录 | 06 批量采集商品 |
-| 02 试用 / 付费开通 | 07 AI 辅助处理商品（可手填） |
-| 03 安装采集扩展 | 08 核对与保存资料 |
-| 04 连接国际站店铺 | 09 提交国际站发布 |
-| 05 配置 AI 与主结构 | 10 查看结果与整改 |
+首次使用先[连接店铺并创建主结构](docs/USER-GUIDE.md#store)。发布前请核对商品和售价，平台受理后扣额，提交失败不扣额。[查看完整步骤](docs/USER-GUIDE.md#collect)
 
-首次准备完成后，可按同类商品反复复用规则。首页的步骤可点击查看详细操作。**正式发布前必须核对实际商品资料及售价；平台成功受理后扣除对应额度，提交失败不扣费，本软件已发布商品的原编号整改免重复扣额。**
-
-[查看逐步图文用户指南 →](docs/USER-GUIDE.md)
-
-### 两种原商品修改入口
-
-在「已发布商品」中按原编号修改本软件已发的商品，免重复扣发品额度。从「修改原商品」读取店铺已有的外部商品，导入工作台不扣额，平台成功受理修改时每件扣 1 条。如果这次修改的回执丢失，且重新读取仍无法核实，本次免扣。工作台会保留记录，防止重复提交。
+**修改已发布的商品**　用伍通发布的商品，按原编号修改免重复扣额。其他来源的商品，国际站受理更新后每件扣 1 条。[查看两种修改方式](docs/USER-GUIDE.md#edit)
 
 ## 扩展安装
 
-在已登录的 1688 商品详情页点击「＋ 添加采集」，可将链接加入当前批次。拖动伍通圆标可调整位置，角标显示该批次已有的链接数，重复添加不会增加计数。
-
-![软件内的真实扩展安装指南](assets/screenshots/extension-guide.png)
-
-1. 在伍通首页「安装 1688 采集扩展插件」区域，一键保存扩展文件夹到桌面，或按安装指南获取 ZIP 并解压。
-2. Chrome 浏览器打开 `chrome://extensions`；Edge 浏览器打开 `edge://extensions`。
-3. 启用开发人员模式，选择「加载已解压的扩展程序」，选中包含 `manifest.json` 的完整扩展目录。
-4. 启动伍通、登录伍通账户，按软件内指南复制扩展配对码，在插件中配对。然后打开已登录的 1688 商品详情页。
-
-**V0.3.9 请同步更新桌面软件和 [1688 采集扩展](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-1688-V0.3.9.zip)。** 解压后将文件复制到原扩展目录，替换同名文件。打开 Chrome 或 Edge 的扩展管理页，点「重新加载」，再刷新工作台和已打开的 1688 商品页。保留原目录可以沿用原配对。
+- **Windows 和 Mac**　[采集扩展 V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip) · [安装与配对步骤](docs/USER-GUIDE.md#extension)
 
 ## AI 服务与平台授权
 
-- Codex CLI、腾讯 WorkBuddy、Google Antigravity、火山方舟 ArkCLI、MiniMax CLI 均可用同一通道处理文字和参考图生图。原先选用百炼 CLI 或 DeepSeek Harness 的用户，升级后需重新选择通道。
-- 保留 OpenAI 和兼容接口，新增火山方舟（豆包）和硅基流动 API 试用。两家新 API 尚未使用真实密钥完成全流程验证。[查看配置方法与使用限制](docs/USER-GUIDE.md#ai-037)
+- Windows V0.4.0 可连接 7 个本机工具（CLI）和 9 个内置 API 通道。用 AI 制定规则时，先连接一个本机工具。其他兼容 OpenAI 的服务可通过「添加其他 API」接入。[查看配置方法](docs/USER-GUIDE.md#ai)
 - 实际可用模型、调用成本、模型权限、地区和服务可用性由对应 AI 服务商决定。AI 费用不在软件套餐内；使用者应遵守对应服务的条款。
 - 国际站发品使用商家有权操作的店铺及平台批准的应用权限。进入首页「店铺 API 申请」指南，按官方平台要求申请，随后在设置中连接店铺。
 - AI 输出需要人工核对。请确认使用的供应商图片、商品资料和品牌信息拥有合法使用权限。平台最终审核以平台结果为准。
@@ -145,6 +123,11 @@
 
 ## 版本更新历史
 
+**V0.4.0 · Windows 正式版、Mac 公开测试版** 新增 AI 配置中心，可分别选择文字、生图和抠图模型，按已知单价估算单条费用。创建主结构时自动列出国际站类目必填项。批量处理时，单项失败不影响其他商品。工作台可换回历史图片，重新发布前可查看改动。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035)
+
+<details>
+<summary>查看历史版本</summary>
+
 **V0.3.9 · Windows 正式版、Mac 公开测试版** 新增按品类设置商品分组、销售单位和数量优惠的功能。修复其他品类商品可能误用仿真花类目、属性和图文规则的问题。请同步更新 1688 采集扩展。修复已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013)
 
 **V0.3.8 · Windows 正式版、Mac 公开测试版** 修复已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.8-b0012)
@@ -171,6 +154,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
+| V0.4.0 | 新增 AI 配置中心，自动列出类目必填项，支持从生成历史换图。 | Windows 正式版、Mac 公开测试版 |
 | V0.3.9 | 新增按品类配置商品资料和报价规则。修复已知问题。 | Windows 正式版 · Mac 公开测试版 |
 | V0.3.8 | 修复已知问题。 | Windows 正式版 · Mac 公开测试版 |
 | V0.3.7 | 多规格独立报价、缺价补录、卖点校验与 AI 通道更新 | Windows 正式版 · Mac 公开测试版 |
@@ -180,5 +164,7 @@
 | V0.3.2 | 新安装向导、独立资料目录、账户活动海报 | 已正式发布 |
 | V0.3.1 | 首页公告、启动时更新公开资料、店铺商品本机预览 | 已正式发布 |
 | V0.3.0（b0005） | 发品中心、批量采集、AI 辅助、价格核算、多店铺主结构、发布状态与整改、邮箱账户和套餐、配套扩展、软件更新及新手指南 | 已正式发布 |
+
+</details>
 
 同一展示版本内的后续修复使用独立构建编号。正式发行日期、构建编号和变更明细以 [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) 为准。

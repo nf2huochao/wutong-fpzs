@@ -1,276 +1,248 @@
-<p align="right"><a href="USER-GUIDE.md"><img src="../assets/chinese.svg" height="34" alt="Simplified Chinese guide"></a></p>
+<p align="right"><a href="USER-GUIDE.md"><img src="../assets/chinese.svg" height="34" alt="简体中文指南"></a></p>
 
-# Wutong Trade Assistant · Illustrated listing guide
+# Wutong Trade Assistant · V0.4.0 user guide
 
-[Mac quick start (English PDF)](Wutong-Listing-Center-V0.3.5-Mac-Guide-en.pdf) · [Windows guide (V0.3.7, Chinese PDF)](Wutong-Listing-Center-V0.3.7-Guide-zh.pdf)
+[Product overview](../README.en.md) · [Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe) · [Windows quick start PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-guide-V0.4.0.pdf) · [Mac installation and upgrades](#mac)
 
-[Back to the product overview](../README.en.md) | [Downloads and releases](https://github.com/nf2huochao/wutong-fpzs/releases)
+**Start with one representative product.** Use it to design rules for the category, then collect the same link in the workspace to review the result. To practice without publishing, stop after saving changes in step 8. Confirming publication sends the listing to your real store.
 
-This guide follows the practical listing workflow in Windows V0.3.9 / Mac V0.3.9. The application currently uses a Simplified Chinese interface; key on-screen labels are included below. Screenshots show the actual software with isolated demonstration products, accounts, stores and statistics. Sample links and identifiers are illustrative; use only your own authorized product information. The Windows PDF includes a V0.3.7 update page. See this online guide for the latest changes. Screenshots and the Mac PDF show V0.3.5.
+| Goal | Steps |
+| --- | --- |
+| Move from an earlier version | [Upgrade the app and collector](#upgrade) |
+| Set up for the first time | [Install](#install) → [Pair the collector](#extension) → [Connect a store](#store) → [Select AI](#ai) → [Set rules](#rules) |
+| Prepare a batch | [Collect](#collect) → [Process](#process) → [Review](#review) → [Submit and track](#publish) |
+| Change a live listing | [Update the original product](#edit) |
+| Resolve a problem or change computers | [Troubleshooting](#help) · [Backup and removal](#backup) |
 
-![End-to-end workflow](../assets/posters/flow-en.png)
+The Chinese text in parentheses matches the controls in the Windows app.
 
-## 01. Install and sign in
+<a id="upgrade"></a>
 
-### Mac public beta
+## Upgrade on Windows
 
-> **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
+1. Save changes in the workspace. Let collection, AI and publishing jobs finish. Export data (导出数据) on Home, store the backup securely and note your current data folder.
+2. In Settings → Software Update (设置 → 软件更新), check for updates (检查更新), choose Update software (更新软件), then launch the installer (启动安装程序) after verification. You can also download [this installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe).
+3. Quit Wutong from the Windows system tray. Install under the same Windows account and keep the existing program and data folders. You can install over the previous version.
+4. Under Software Update → Version information (版本信息), verify **V0.4.0 · b0035**. Check your stores, profiles and workspace products.
+5. Check the collector in your browser’s extension manager. Keep **0.3.10** if already installed. For an older copy, unpack the [new ZIP](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip) into the original extension folder, replacing the previous files. Keep `manifest.json` at the top level of that folder. Reload the extension and refresh Wutong and any open 1688 pages.
 
-1. Check your chip and macOS version under About This Mac. Download the [Mac disk image (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/Wutong-0.3.9-macOS-arm64-beta.dmg).
-2. Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications.
-3. Wutong opens Home in a local browser. To reopen it, choose 打开首页 from the Wutong menu bar icon. Use Chrome or Edge for the collector. Try one product before starting a batch.
+<a id="mac"></a>
+## Mac installation and upgrades
 
-Your account, plan and credits work on both platforms. Product files stay on each computer. To move them, back up first, then use 导入数据 (Import Data) on the new computer and check the results.
+**The V0.4.0 public beta requires Apple silicon and macOS 15 or later.** Intel Macs are unsupported. The app has an ad hoc signature and has not been signed with an Apple Developer ID or notarized. If macOS blocks the app, stop and keep your security settings in place.
 
-**Another browser needs pairing?** Select 配对其他浏览器 (Pair Another Browser) from the Windows tray or Mac menu bar and follow the prompts in a trusted browser on this computer. Keep the one-time link private. The 1688 extension uses its own pairing code from Home.
+1. When upgrading, save your work, wait for tasks to finish and back up with Export Data (导出数据) on Home. Quit Wutong from the Mac menu bar. New users can start at step 2.
+2. Open the [Mac beta DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/Wutong-0.4.0-macOS-arm64-beta.dmg) and drag Wutong.app to Applications. When upgrading, replace the old app and keep the data folder. Eject the disk image and open Wutong from Applications.
+3. Sign in with an email code in My Account (我的账户) and keep Wutong running in the menu bar. [Install and pair the V0.3.10 collector](#extension). Follow the same store, AI rule and publishing steps below.
 
-### Windows stable
+Upgrade the Mac app manually using the latest DMG.
 
-Download the [64-bit Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-setup-V0.3.9-b0013.exe) from the [official release](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013). Save your work and exit any previous version before upgrading. Choose separate folders for the app and your data. To move existing data, export a backup first and select the new data folder in the wizard. Setup copies and checks your files and keeps a backup on the original drive. You can create a desktop shortcut and launch Wutong when setup finishes.
+<a id="install"></a>
 
-### Sign in on either platform
+## 01　Install and sign in on Windows
 
-1. On Home (`首页`), review connection indicators and the onboarding guide. Each of the ten workflow steps opens a guide. Current announcements appear above the guide. Select the close button on the right to dismiss one.
-2. Open Account & Plans (`账户与套餐`) from the lower-left account entry or Home. Select Email Login (`邮箱登录`). The early-bird poster comes with the app and can be viewed offline. Close it in the upper right or press Esc. It appears at most once per app session. Contact support to confirm eligibility and check the order amount before paying.
-3. Enter an email address you control, read and confirm the Terms of Service and Privacy Policy, and select Get Verification Code (`获取验证码`). Enter the six-digit code from your mailbox and confirm. Never share the code with anyone.
-4. Confirm that your account is signed in. To switch accounts, use `切换账号` and select a saved email. Choose Add Account (`新增账号`) to open email verification for a different account.
+Prepare a 64-bit Windows 10 or 11 PC, an email address, Chrome or Edge with access to 1688, and an Alibaba.com store you have permission to manage.
 
-![Home and onboarding](../assets/screenshots/home.png)
+1. Use the Windows installer on [this release page](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035). It has no Windows publisher signature. If Windows reports an unknown publisher, check the source and compare the file with the checksum on the release page.
+2. Choose the program and data folders. Start Wutong and leave the desktop program running while you work. Reopen the workspace from the system tray if you close the browser.
+3. Sign in under My Account (我的账户) using the code sent to your email. Check trial eligibility, quota and expiry. Review the price and service terms before ordering. If a payment is pending, check My Orders (我的订单) before paying again.
 
-![Email sign-in dialog](../assets/screenshots/email-login.png)
+**Listing quota and AI charges are separate.** Generating rules, translations or images can use your provider’s quota. You can skip AI processing and edit by hand.
 
-![Switch account dialog](../assets/screenshots/switch-account.png)
+<details>
+<summary>Sign-in example from an earlier version</summary>
 
-**Ready when:** the account page shows a signed-in account. New collection and AI processing require sign-in.
+![Email sign-in](../assets/screenshots/email-login.png)
 
-## 02. Claim trial or purchase a plan
+</details>
 
-Open Account & Plans. Eligible accounts can claim 10 free credits once, with up to five per store and one month of validity. Paid Basic, Standard, Credit Pack, Six-Month Unlimited and Custom plans are available according to current conditions.
+<a id="extension"></a>
 
-![Account and plan overview](../assets/screenshots/account.png)
+## 02　Install and pair the 1688 collector
 
-![Six plan types](../assets/screenshots/account-plans.png)
+1. On Home, select Save extension to desktop (保存扩展到桌面) or unzip the [V0.3.10 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip). Keep the folder in place.
+2. Use the browser profile you normally use for 1688. Open `chrome://extensions/` in Chrome or `edge://extensions/` in Edge.
+3. Enable developer mode, select Load unpacked and choose the **folder that directly contains `manifest.json`**. Enable only one Wutong collector in that browser profile.
+4. Copy the collector pairing code from Wutong Home and enter it in the extension. Refresh Home, sign in to 1688 in the same browser and open a product page.
 
-1. Choose the plan and review the actual quote, benefits, validity and refund rules. Credit packs are purchased in units of 50 credits.
-2. Before creating an order, review the terms and disclaimer and confirm the specific purchase. A changed quantity or amount requires reconfirmation; replacing an existing Standard plan requires an additional confirmation when applicable.
-3. Create a manual-payment order, contact the official support channel with its order number, and verify the exact payment information before making your own payment. Do not pay an unverified recipient.
-4. The administrator activates rights after confirming receipt. Check My Orders (`我的订单`). Unpaid valid orders may be cancelled; for a paid or unclear order, check its status or contact support instead of paying twice.
+**Check** that the collector shows Connected (已连接). Browser pairing links and extension pairing codes serve different purposes. Keep both private.
 
-![Quote and agreement confirmation before placing an order](../assets/screenshots/payment-order.png)
+<a id="store"></a>
 
-Software charges do not include AI fees. Listing credits are deducted on successful platform acceptance, not merely a failed submission. Corrections made via Published Products to items previously published by this app use no further listing credit. Refunds of eligible unused Basic credits and upgrades use the actual paid amount under the displayed rules.
+## 03　Authorize a store and select a category
 
-**Ready when:** the account shows an available trial or the purchased rights.
+### Connect the store
 
-Account & Plans initially displays locally cached information. Use Refresh Status for current prices and entitlements. If a pending order and the current price differ, you may continue with the old amount or confirm cancellation and create a new order. For the Custom plan, open and confirm its separate service agreement.
+1. On Home, open the store API guide (店铺 API 申请). Apply for the app and permissions for your store. Have your App Key, App Secret and registered callback URL ready.
+2. Open Settings → Store Connections → Add store (设置 → 店铺链接 → 新增店铺). Enter a recognizable name and the application details. The callback URL must exactly match the registered URL. Save the connection settings (保存连接设置).
+3. Select 前往国际站授权 to authorize the store. Check which store is signed in and keep Wutong running. If prompted, paste the complete callback URL into Wutong and select 保存授权结果并检查连接.
+4. Check the connection (检查连接设置) and verify the store name and status. Enter credentials only in the appropriate fields.
 
-## 03. Install the collector extension
+### Create a profile
 
-> **Update both the desktop app and the [1688 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.3.9-b0013/wutong-1688-V0.3.9.zip) to V0.3.9.** Extract the ZIP into the existing extension folder, replacing matching files to preserve pairing. Reload the extension in Chrome or Edge, refresh the workspace and 1688 tabs.
+A category profile (主结构) holds the rules for one category within a store. For example, create separate profiles for desk lamps and backpacks.
 
-Open the 1688 extension installation guide on Home (`扩展安装指南`).
+1. Under Store Connections, select Add profile (新增主结构), enter a name and choose the store.
+2. Select the most specific Alibaba.com category. This determines the required fields. Choose a store group to control where buyers find the item in your store. Save (保存主结构).
+3. Wutong requests the category requirements and lists required fields under Default platform attributes (默认平台属性). If the request fails, check the authorization and category. Ask the primary AI to read the requirements again during setup.
 
-![Actual extension guide](../assets/screenshots/extension-guide.png)
+<a id="ai"></a>
 
-1. Save the complete extension folder to the desktop (`一键保存到桌面文件夹`), or download and extract the ZIP. Keep the folder containing `manifest.json`.
-2. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge. Turn on Developer mode and select Load unpacked. Select the extension folder.
-3. Keep Wutong running and sign in. Use the in-app guide to copy the collector pairing code and confirm pairing in the browser extension. Do not share it.
-4. Sign in to 1688 in the same browser and open an authorized product detail page. Pin the collector to the toolbar if convenient.
+## 04　Choose how to use AI
 
-**Ready when:** Home shows the collector extension as connected. If not, verify installation, pairing, sign-in and the browser being used.
+Open Settings → AI settings (设置 → AI 配置中心). The primary AI designs the rules. The workspace processes products using your saved plan. Different services can handle these tasks.
 
-For this release, check that only one collector is enabled and that its version is 0.3.9.
+### Use my existing AI (使用我已有的 AI)
 
-On a signed-in 1688 product detail page, click **添加采集** to add the link to the current batch. Drag the round Wutong mark to move the control. Its badge shows the number of links in that batch; adding the same link again does not increase it.
+Install and sign in to Codex or Claude Code locally. Choose the tool. Leave its path blank unless automatic detection fails. Follow the prompts to fetch models, check the connection, review available settings and save (保存设置).
 
-## 04. Connect an Alibaba.com store
+Codex can design rules and reference images in a dedicated conversation. Claude Code alone cannot translate or generate images in the workspace. For those tasks, use the pay-as-you-go mode and select suitable models.
 
-Wutong publishes through approved Alibaba.com application interfaces. Use a merchant account and store you are authorized to manage.
+### Pay as you go (使用 API 按量付费)
 
-![Store API application guide](../assets/screenshots/shop-api-guide.png)
+1. **Connect your services.** Sign in locally for a CLI tool. For an API, use Get key (获取密钥) to visit the provider. Enter the key, fetch models (拉取模型) and check the connection (检查连接) where available. Save the connection (保存连接).
+2. **Select a primary AI.** Choose a connected CLI in the plan card. If you only have an API key, connect a compatible CLI before asking the primary AI to design rules.
+3. **Choose a plan.** Available models depend on your provider and account permissions.
 
-1. In Home, open the Store API Application guide (`店铺 API 申请`). Follow the official developer links to register and create an appropriate application.
-2. Register the callback URL and request the permissions needed for authorization, categories, product forms, image upload, creation/modification and status queries. Actual permissions depend on platform approval.
-3. After approval, find the application key, secret and registered callback URL. Keep the secret private.
-4. Open Settings → Store Connection (`设置 → 店铺链接`). Add a store (`新增店铺`), enter the correct values and save connection settings.
-5. Proceed to official store authorization, confirm the correct store and follow the official authorization page. Keep Wutong running, follow the callback guidance and check the connection settings.
+| Option | Image processing |
+| --- | --- |
+| Economy (经济优先) | Volcengine Ark generates images and Alibaba Cloud removes backgrounds. Use the dedicated Aidge key for background removal. No model download or paid test cutout is required. |
+| Ark only (仅用火山方舟) | Ark handles image generation and white backgrounds. |
+| Custom (自行配置方案) | Select text, standard image, complex image and cutout models. Standard and complex images can use the same model or different ones. |
 
-![Store and category profiles](../assets/screenshots/shop-settings.png)
+**Review costs.** Hover over Cost details (费用明细). The estimate covers six main images, six detail images, five SKU images and text. A subtotal (小计) includes only models with known prices. Your provider determines the final charge.
 
-**Ready when:** the store connection shows success. Account store/device registration and swap restrictions are displayed in Account & Plans. A successful authorization does not automatically mean all publishing permissions have been approved.
+**Save the plan.** Set concurrency, select Save settings (保存设置) on your chosen card and check the final selection (最终选择). Wutong allows up to 20 concurrent API jobs, 10 for Codex and one for WorkBuddy. The provider may impose a lower limit. Reduce concurrency if requests are throttled.
 
-## 05. Configure AI and category profiles
+For another OpenAI-compatible provider, choose Add another API (添加其他 API). Verify the service address before entering your key. Fetch models, check the connection and save. The service gets its own card.
 
-A category profile (`主结构`) is a repeatable merchant-defined rule set for products in a particular store and category. AI is optional; settings can be prepared manually.
+<a id="rules"></a>
 
-### Keep categories separate
+## 05　Set rules with the primary AI
 
-1. Under Settings → Category profiles, create a separate profile for each category, such as hotel beds and artificial flowers. Choose the store's international marketplace category. The product group is optional. Use the full path for duplicate group names.
-2. Check the sales unit, minimum order quantity, and volume discounts. Enter 50 = 5 for 5% off from 50 sales units, or leave it blank for no discount. SKU-specific pricing does not stack with volume discounts.
-3. If you buy by the piece and sell sets of two, enter 0.5 sets per piece in Trade information → Calculation. At CNY 70 per piece, a set costs CNY 140. The unit glossary affects English wording only.
-4. For older products assigned to the wrong category, select the correct profile and choose Apply current profile under Workbench → Product category → Status / Actions. Read the prompt and review manual changes, especially photos, descriptions, and prices.
+1. In Settings → Profile rules (设置 → 主结构规则), check the store, category and group. Select AI 配置规则 for a new setup or 重新配置 to revise an existing setup.
+2. Open a suitable 1688 product page in the paired browser. In the sample product section (代表商品采集), use 更多采集方式 → 读取已打开的商品页. Select the page and click 采集到主结构. Wait for 已加入代表商品资料.
+3. Describe the target market, buyers, desired main images and product detail priorities. Only include services and response times you can deliver. To keep your current images, select 仅配置规则，保留现有范图.
+4. Select 交给主AI设计 to start. Follow the path for your chosen mode.
 
-### Configure AI
+| Mode | What happens next |
+| --- | --- |
+| Dedicated AI conversation | Send your requirements in the conversation. If generating new reference images, inspect them before replying 确认回填. Return to Wutong, review the result and save (保存配置). |
+| Pay as you go | Confirm sending the brief and sample product text. The primary AI drafts rules and prompts. If you want reference images, approve the cost separately. The selected image models generate them. Inspect the images and save the ones you select, or save just the rules. |
 
-1. Open Settings → AI Connection (`AI 连接`). Select your authorized CLI or API provider and fill in the required settings.
-2. Read the AI risk notice before saving or checking a newly selected connection. Never disclose API keys publicly.
-3. Check the connection. Under Models & Efficiency (`模型与效率`), select available text/image models and parallelism suitable for your account permissions, quota and network conditions.
+**已回填，待保存 means the draft still needs your approval.** Review the proposal and AI usage statement. Check the confirmation box and save. Once the profile shows 已生效, future jobs use the saved rules.
+
+### Check fixed and product-specific attributes
+
+Open 打开当前规则 → 商品参数 → 属性填入规则. Compare each required attribute with the permitted values and restrictions for the selected category.
+
+- The default country of origin is China. Check the actual origin.
+- For material, size or manufacturing process, choose 1688 优先 to use each product’s source data first. Only enter a fallback that you can verify for the category.
+- Review title, selling point and image instructions under 生成规则, and reusable content under 模板. You can edit fields marked AI.
+
+### Change only part of a profile
+
+For the same store, profile and category, return to a dedicated conversation that previously sent rules back to Wutong. Be specific about what to keep.
+
+> Update just the title and selling point rules. Start titles with the product type and material. Describe uses in the selling points. Keep all image slots, reference images and pricing. Do not regenerate images. Send the revised rules back for review.
+
+Review and save in Wutong. You can also edit current rules directly, or open an earlier AI draft (AI 草稿) and select 应用到当前规则 to reuse it. Existing products are not reprocessed automatically.
+
+<a id="collect"></a>
+
+## 06　Collect products into the workspace
+
+The sample product helps design your rules. **To edit and publish an item, add it to the workspace as well.**
+
+1. Open 商品工作台 and check the store and profile. Choose 批量采集, enter the 1688 product links and select 开始采集. Alternatively, use ＋ 添加采集 on a 1688 product page to queue the link.
+2. Complete any sign-in or verification in the browser. When collection finishes, choose 加入商品资料 and check the item count.
+3. Toggle 原始采集数据 to compare source images, prices and variants with your edits. Use 补采缺失资料 to retrieve missing data when available. Check information absent from the listing with the supplier.
+
+The workspace batch and items waiting to join it can total up to 50 products. The product count, number of AI calls and concurrent jobs are separate measures.
+
+<a id="process"></a>
+
+## 07　Prepare copy and images
+
+1. Select products, click AI处理 and choose the text, attributes and images to process. Verify the number of items, scope and providers before choosing 开始处理. Providers will receive the data they need.
+2. Follow progress in 状态 / 操作. Eligible tasks retry once. If that fails, Wutong keeps the reason and continues other tasks that can run.
+3. Use 重新AI next to an item to retry it. For one image, hover over the star icon below the image, check that it says 重做AI and confirm. A new call can incur another charge.
+4. To restore an earlier result, expand 生成历史 and select the replacement icon at the lower right of the desired image. Check the corresponding slot. You can also upload a local image (本地上传图片).
+
+Resolve expired logins, insufficient balance or local problems before resuming. A request already sent can return after you pause or stop the queue. Check AI 配置中心 → 用量记录 if a charge is unclear.
+
+<a id="review"></a>
+
+## 08　Check images, prices and company content
+
+| Workspace section | Check before submitting |
+| --- | --- |
+| Category (商品类目) | Store, profile and final Alibaba.com category. |
+| Basic information (基本信息) | Title, brand rights and store group. |
+| Main images (商品主图) | Cover, design, color and order. Enlarge images to verify text and numbers. |
+| Attributes (商品属性) | Required fields, allowed options, source data and custom attributes. |
+| Trade information (交易信息) | Expand all variants to check photos, cost, USD price, stock, unit and minimum order. Check the calculation under 计算方式. |
+| Product details (详情描述) | Check selling points and detail images. Choose a template in 公司模板 and check the introduction, company photos and FAQs separately. |
+| Other (其他) | Lead times for each quantity range, packaging and logistics. |
+
+**Check each variant’s cost.** Confirm missing prices with the supplier. For a carton priced at CNY 120 containing 12 pieces sold individually, the cost per piece is CNY 10. Account separately for freight, packaging and other costs.
+
+**Check the template.** After switching templates, look for 已自动填入 on each row. Verify any manual changes that Wutong preserved. The original data view shows the supplier’s content. Return to edit mode to see your store’s template.
+
+Run 一键检查, resolve missing items and click 保存修改. Review images and promises yourself. **Stop here if you are practicing.**
+
+<a id="publish"></a>
+
+## 09　Publish and track a new product
+
+1. Select saved products and choose 发品, or open 国际站发品.
+2. Check the store and number of eligible products. Return to the workspace to complete and save missing information.
+3. Click 发布所选商品. Check the store, product count, prices and quota before confirming submission to the live store.
+4. In 批次记录, select 查看批次 and check each item.
+
+| Status | What to do |
+| --- | --- |
+| 审核中 | The platform is reviewing the submission. Even if 发布成功 also appears, wait for confirmation that it is live. |
+| 待核对 or unknown | Check the existing batch and the store dashboard before taking further action. |
+| 审核失败 | Read the reason and correct the original product. Use values allowed for the category. |
+| 已上架 | Search by Alibaba.com product ID in 已发布商品. If images still need checking, query the existing record. |
+
+<a id="edit"></a>
+
+## 10　Update a product and keep its original link
+
+Choose the path that matches where the listing was originally published. Both keep the Alibaba.com product ID.
+
+| Origin | How to start | Submission and quota |
+| --- | --- | --- |
+| Published with Wutong | Search by ID in 已发布商品. Select the item, then choose 修改所选商品 → 加入商品工作台. | Choose 重新发布. Updating the original ID incurs no second listing charge. |
+| Published outside Wutong | Open 修改原商品 → 读取数据, search by ID, select the item, choose 修改商品 and confirm import. | Choose 修改原有商品. Reading and importing are free. Each accepted update uses one listing credit. |
+
+For listings originally published outside Wutong, submission reserves one credit. Wutong charges it when the platform accepts the update or a check confirms success. A failed submission or a lost receipt that cannot be verified releases the credit.
+
+Verify the ID, edit and save. Review the changes and quota notice in the confirmation window. Choose 取消 to preview only. **Confirming changes the live product.** Track the result on 国际站发品. Verified updates show the revised title and cover in the current list. Historical details keep the original submission.
+
+<a id="help"></a>
+
+## Troubleshooting
+
+| Problem | Check first |
+| --- | --- |
+| Collector disconnected | Confirm Wutong is running and the collector is enabled in the same browser profile as 1688. Reload it and refresh the pages. |
+| Primary AI awaiting a check | Allow the startup check to finish. If signed out, sign in to the tool and check the connection again. |
+| Cannot save a plan | Check the chosen CLI and the text, image and cutout channels. Alibaba Cloud cutout requires its dedicated Aidge key. |
+| Rules appear unchanged | Check the current profile and whether it says 已生效 or 已回填，待保存. Review existing products individually. |
+| Product missing from the list | Check the store, filters and platform ID. After changing computers, verify the original backup and store dashboard. |
+
+<a id="backup"></a>
+
+## Backup, transfer and removal
+
+- **Change computers.** Export data (导出数据) on the old computer. Import (导入数据) on the new one. Check the preview, then verify stores, profiles, products and images. Exporting one profile covers only that configuration.
+- **Uninstall.** Back up data and quit from the system tray. Use Windows Installed Apps or the [uninstaller](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-uninstall-V0.4.0-b0035.exe). Check the folders before confirming.
+- **Get help.** Settings → About (设置 → 关于软件) lists support contacts, the agreement, privacy policy and disclaimer. Include your version, build, screen and steps. Redact keys, verification codes, pairing codes, callback URLs and private store information.
 
 <a id="cli-036"></a>
 <a id="ai-037"></a>
 
-### V0.3.9 · Use one provider for English copy and product images
-
-If you used Bailian CLI or DeepSeek Harness, choose another provider under Settings → AI Connection. Wutong will not switch providers automatically.
-
-**Local tools**　Install and authorize the command-line tool first. A desktop app alone may not include it. Codex CLI remains available. The four tools below support text and reference-based image generation. AI image review is unavailable for these four tools.
-
-| Provider | Command | Check before use |
-| --- | --- | --- |
-| Tencent WorkBuddy | `codebuddy` | Sign in to WorkBuddy Code and check ImageGen access. For npm on Windows, enter the full path to `codebuddy.cmd` if needed. |
-| Google Antigravity | `agy` | Sign in to the CLI and check access to the built-in image generator. |
-| Volcengine ArkCLI | `arkcli` | Configure text and Seedream under one account. Check endpoint IDs and billing settings. |
-| MiniMax CLI | `mmx` | Use a mainland China account with text and MiniMax-H3-Image editing access. |
-
-1. Save the connection and click Check Program (检查程序). This checks local startup only. On Mac, use `command -v arkcli` or the relevant command and enter the returned path if needed.
-2. Under Models & Efficiency, choose a preset or keep the tool default. Never enter a key in a model ID field.
-3. Try one authorized product. Generate its English title, then click AI 一下 on one image. Check the results and charges before processing a batch. After a timeout, check the provider’s task history before retrying.
-
-**API**　Select API and your provider under Settings → AI Connection. OpenAI and compatible interfaces remain available. Two new integrations are experimental. Offline tests do not establish end-to-end operation with live API keys. A web sign-in does not grant API access.
-
-- **Volcengine Ark (Doubao)**　Enter an Ark API key and verify access to the text, image generation and image review models.
-- **SiliconFlow**　Enter a SiliconFlow API key. When using Kolors, Wutong combines multiple references into one sheet. Review color and detail carefully.
-
-Save and check the connection. Your provider may bill each task separately. A listed model does not guarantee access or free usage.
-
-![AI connection settings](../assets/screenshots/ai-connection.png)
-
-### Create a category profile
-
-1. Go to Settings → Store Connection and add a category profile (`新增主结构`). Enter its name and owning store, and select the correct leaf category.
-2. Set only accurate common defaults for stock, material, origin, dispatch time and other attributes. Leave unknown values unset.
-3. Save the profile. If desired, edit it and choose `用 AI 生成本类目初版规则`, describe a representative product or select a previously collected item, then review and confirm the proposed initial rules.
-4. Open Category Profile Rules (`主结构规则`) and select the intended profile. Review Product Parameters, Generation Rules and Templates (`商品参数`, `生成规则`, `模板`): image positions, SKU count, MOQ, titles, selling points, custom attributes, generation requirements, company templates and pricing.
-5. Save each section. You can import/export a profile or all profiles from the store/profile list. Preview and check the store/category mapping before confirming an import.
-
-![Configuration guide](../assets/screenshots/configuration-guide.png)
-
-![Category profile rules](../assets/screenshots/structure-rules.png)
-
-**Ready when:** the intended profile is saved; the selected AI connection checks successfully if you use AI.
-
-## 06. Collect products in batches
-
-1. In the Product Workspace (`商品工作台`), confirm the intended store and category profile.
-2. On the signed-in 1688 product page, click the collector to add its link to batch collection. Alternatively, open `批量采集` and paste authorized product links directly.
-3. Add input rows using `新增链接` as needed. Remove duplicates and keep the current batch plus pending additions within 50 products.
-4. Choose Start Collection (`开始采集`), observe the queue and handle any login, incomplete or failed reads according to the interface. Continue unfinished collection when available.
-5. Choose Add to Product Data (`加入商品资料`) after collection completes. Confirm that the products appear in the workspace. Check history or supplement missing data if needed.
-
-![Batch collection dialog](../assets/screenshots/batch-collection.png)
-
-Source data is limited to information available on the product page. Confirm supplier details, prices, stock, specifications and rights to use the images.
-
-## 07. Prepare product information with AI
-
-1. Select one or more products in the workspace and click AI Processing (`AI处理`).
-2. In the scope dialog, select titles, properties, main images, selling points or detail images as needed. Confirm the task counts and click Start Processing (`开始处理`). Check the selected products, text tasks, newly generated images and reused images separately. Your AI provider may bill failed requests, timeouts and retries as well.
-3. Monitor text/image progress and item status. End AI Processing (`结束 AI 处理`) cancels queued work. Requests already sent may finish and write back. Wait for them to finish before deleting, recollecting or publishing those items.
-4. For images, review reference ordering, individual AI attempts, existing versions and local uploads. Check that generated images match the actual product, and preserve important manual edits.
-
-![AI scope selection](../assets/screenshots/ai-selection.png)
-
-![Main-image slots and individual processing](../assets/screenshots/workspace-images.png)
-
-AI output is a draft, not verified fact. Do not invent materials, dimensions, certifications, stock, lead times, after-sales promises or brand information. You may skip AI completely and edit manually.
-
-## 08. Review all sections, calculate prices and save
-
-Variants can have different costs. Wutong calculates USD prices per variant and does not fill gaps with the lowest price. Same-cost items can still use quantity tiers. In 交易信息 → 计算方式, check the minimum order, purchase unit and sales unit. Confirm missing costs with the supplier and enter them for the matching variant or collect the item again. Review cost changes and manually edited prices before publishing.
-
-| Section in the workspace | Review checklist |
-| --- | --- |
-| 商品类目 / Category | Correct store, profile and platform leaf category. |
-| 基本信息 / Basic information | Accurate English title and product grouping; no unauthorized branding. |
-| 商品主图 / Main images | Count, order, image quality and consistency with actual color/specification. |
-| 商品属性 / Properties | Verified material, size, use, origin and platform/custom attributes. |
-| 交易信息 / Trade | SKUs, available stock, selling units, MOQ, tier prices and exchange rate. |
-| 详情描述 / Details | Selling points, product pictures, company content and FAQs matching product facts. |
-| 其他 / Other | Dispatch time, packaging, shipping and actual trading terms. |
-
-![Basic product information](../assets/screenshots/workspace-basic.png)
-
-![Product and custom attributes](../assets/screenshots/workspace-attributes.png)
-
-### Review pricing and SKU information
-
-In Trade, check procurement cost and currency, source specifications, inventory, selling units and quantity tiers. Review the actual exchange rate, procurement basis and your saved pricing settings using the pricing entry. Confirm your costs and business rules instead of treating AI estimates as real purchase prices.
-
-![Trade information and pricing](../assets/screenshots/workspace-trade.png)
-
-### Review details and original source data
-
-Use Original Collection Data (`原始采集数据`) to compare the source information, then return to editing. The original and edited data are stored separately. Ensure company templates describe your own real business.
-
-![Product details and images](../assets/screenshots/workspace-details.png)
-
-Run One-click Check (`一键检查`), resolve missing or incorrect items, and click Save Changes (`保存修改`). **Formal publishing uses saved product data.**
-
-## 09. Submit to Alibaba.com
-
-1. Select reviewed, saved products and enter the Alibaba.com Publishing page (`国际站发品`). Check the intended store and profile.
-2. Review each product's readiness. Unprocessed, processing or incomplete products need further preparation. Ready to Submit (`可提交发布`) means local checks have passed; final platform validation still applies.
-3. If information is incomplete, save it in the workspace. For publishing, select eligible products, click Publish Selected Products (`发布所选商品`), review the confirmation and only then submit.
-4. Review batch records and results. On failure, uncertainty or reconciliation messages, inspect the existing batch and platform state before retrying. Do not create duplicate submissions.
-
-![Publishing page and readiness statuses](../assets/screenshots/publish.png)
-
-Formal publishing is an external business operation. Confirm rights, store, commodity information and prices. Credits are charged on successful platform acceptance, which is distinct from final listing approval.
-
-## 10. Review platform results and revise
-
-1. Submitted products remain on the publishing page until the platform confirms the published status. The app schedules a status read after about 30 minutes.
-2. If still in review, wait or query status as prompted. For rejected listings, check the reason and follow the original-ID correction process rather than repeatedly creating new listings.
-3. Open Published Products (`已发布商品`). Search by name or listing ID; inspect the seven product sections.
-4. Select one or more items and choose Modify Selected Products (`修改所选商品`) to return them to the workspace with their original platform identifiers. There are up to 50 rows per page and 50 selected items across pages.
-5. Review and save your corrections, resubmit through the original-ID revision process and verify the subsequent platform result.
-
-![Published products, search, selection and pagination](../assets/screenshots/published.png)
-
-**Ready when:** the platform result is confirmed, necessary corrections are addressed and batch records are available to review.
-
-### Edit a listing that already exists in the store
-
-Updates from Published Products (`已发布商品`) to listings previously published by this software use no additional listing credit. Edit Original Product (`修改原商品`) reads an existing listing from the authorized store. Importing it into the workspace is free. When the platform accepts an update to an external listing through this path, one credit is used per item. For a pending or uncertain outcome, check the original receipt before retrying.
-
-Select the authorized store, read the list, search by platform ID, select the items and confirm import. Check the original ID, SKU prices and warehouse stock. Review each change and its cost before confirming. The receipt shows the outcome separately for every item.
-
-![Confirmation before importing an existing listing](../assets/screenshots/original-import.png)
-
-## Maintenance, backup and updates
-
-### Backup and migration
-
-From Home, make an all-store backup (`导出数据`) and store it securely. Install Wutong on the new computer, import the backup and restore required account/store settings according to the software prompts. Category profiles can also be exported/imported independently. Never publish merchant backups.
-
-### Updating the app
-
-**Mac public beta** — Save edits and wait for collection, AI and publishing to finish. Select 导出数据 (Export Data) on Home to back up your workspace. Choose 退出伍通外贸助手 (Quit) in the menu bar. Get the new DMG from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases), check compatibility and manually replace Wutong.app in Applications.
-
-**Windows** — Save edits and wait for AI/publishing tasks to finish. Open Settings → Software Update or use the Windows tray menu to check for updates. After download, verification and explicit installation confirmation, follow the wizard. Update the collector to V0.3.9 as described above.
-
-![Software Update](../assets/screenshots/software-update.png)
-
-### Uninstall
-
-**Mac** — Back up your work and quit Wutong from the menu bar. Move Wutong.app from Applications to the Trash. Local data is stored separately in `~/Library/Application Support/WutongTradePublisher`.
-
-**Windows** — Save edits and exit from the Windows tray. Launch the supplied uninstaller or use Windows Installed Apps. The wizard removes the software and shortcuts and keeps products, settings and account data.
-
-### Terms, privacy and support
-
-Settings → About (`关于软件`) contains the software version, Terms of Service, Disclaimer, Privacy Policy and current support contacts. Payment instructions also appear in Account & Plans. The personal information handler is Chengdu Wutong Huanyu Technology Co., Ltd. (成都伍通寰宇科技有限公司); use the in-app support channel for access, correction or deletion requests.
-
-![About the software](../assets/screenshots/about.png)
-
-[Back to the product overview](../README.en.md) | [Official releases](https://github.com/nf2huochao/wutong-fpzs/releases)
+See [earlier AI instructions](https://github.com/nf2huochao/wutong-fpzs/blob/a10e1b012fc0fb2fba277a247e1d36f9a1da008a/docs/USER-GUIDE.en.md#ai-037) for older versions. [Return to the product page](../README.en.md)
