@@ -1,8 +1,8 @@
 <p align="right"><a href="USER-GUIDE.en.md"><img src="../assets/english.svg" height="34" alt="English guide"></a></p>
 
-# 伍通外贸助手 · V0.4.0 使用指南
+# 伍通外贸助手 · V0.4.1 使用指南
 
-[返回首页](../README.md) · [Windows 安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe) · [Windows 新手指南 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-guide-V0.4.0.pdf) · [Mac 安装与升级](#mac)
+[返回首页](../README.md) · [Windows 安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe) · [Windows 新手指南 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-guide-V0.4.1.pdf) · [Mac 安装与升级](#mac)
 
 **第一次用，先选一件有代表性的商品。** 用它设置同类商品的规则，再用同一条链接在工作台检查成品。只想熟悉软件时，做到「保存修改」就可以停下。确认发品会把商品提交到真实店铺。
 
@@ -19,18 +19,18 @@
 ## Windows 从旧版升级
 
 1. 在商品工作台保存修改，等采集、AI 处理和发品任务结束。回到首页点「导出数据」，把备份放在安全的位置，记下原资料目录。
-2. 进入「设置 → 软件更新」，点「检查更新 → 更新软件」。下载并校验完成后点「启动安装程序」。也可以直接下载[本版安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe)。
+2. 进入「设置 → 软件更新」，点「检查更新 → 更新软件」。下载并校验完成后点「启动安装程序」。也可以直接下载[本版安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe)。
 3. 从 Windows 右下角系统托盘退出伍通。使用原 Windows 账户，按向导沿用原程序目录和资料目录，无需先卸载。
-4. 打开「设置 → 软件更新 → 版本信息」，核对 **V0.4.0 · b0035**。再核对店铺、主结构和工作台里的商品。
-5. 在浏览器扩展管理页查看「伍通1688采集扩展插件」的版本。已是 **0.3.10** 可以继续使用。旧版请将[新版 ZIP](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip)解压，把包含 `manifest.json` 的整套文件放到原扩展目录，替换同名文件。在扩展管理页点「重新加载」，再刷新伍通和已打开的 1688 商品页。
+4. 打开「设置 → 软件更新 → 版本信息」，核对 **V0.4.1 · b0042**。再核对店铺、主结构和工作台里的商品。
+5. 在浏览器扩展管理页查看「伍通1688采集扩展插件」的版本。已是 **0.3.10** 可以继续使用。旧版请将[新版 ZIP](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip)解压，把包含 `manifest.json` 的整套文件放到原扩展目录，替换同名文件。在扩展管理页点「重新加载」，再刷新伍通和已打开的 1688 商品页。
 
 <a id="mac"></a>
 ## Mac 安装与升级
 
-**V0.4.0 公开测试版仅支持 Apple 芯片和 macOS 15 或更高版本。** 不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证。如果系统阻止打开，请停止安装，保留系统安全设置。
+**V0.4.1 公开测试版仅支持 Apple 芯片和 macOS 15 或更高版本。** 不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证。如果系统阻止打开，请停止安装，保留系统安全设置。
 
 1. 升级前，保存修改并等待任务结束。在首页点「导出数据」备份，再从 Mac 顶部菜单栏退出伍通。首次安装可直接从下一步开始。
-2. 打开 [Mac 测试版 DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/Wutong-0.4.0-macOS-arm64-beta.dmg)，将 Wutong.app 拖进「应用程序」。升级时替换旧应用，保留原资料目录。拷贝完成后推出磁盘映像，从「应用程序」打开伍通。
+2. 打开 [Mac 测试版 DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg)，将 Wutong.app 拖进「应用程序」。升级时替换旧应用，保留原资料目录。拷贝完成后推出磁盘映像，从「应用程序」打开伍通。
 3. 在「我的账户」用邮箱验证码登录。保持伍通在菜单栏运行。按[扩展安装和配对步骤](#extension)使用 V0.3.10 采集扩展。以下店铺、规则和发品步骤两端通用。
 
 Mac 版通过新版 DMG 手动更新。
@@ -41,7 +41,7 @@ Mac 版通过新版 DMG 手动更新。
 
 准备 Windows 10 或 11 的 64 位电脑、常用邮箱、能登录 1688 的 Chrome 或 Edge 浏览器，以及有权管理的阿里巴巴国际站店铺。
 
-1. 从[本版发行页](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035)下载 Windows 安装程序。安装器没有 Windows 发布者签名，如遇未知发布者提示，请先核对下载来源和发行页的文件校验值。
+1. 从[本版发行页](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)下载 Windows 安装程序。安装器没有 Windows 发布者签名，如遇未知发布者提示，请先核对下载来源和发行页的文件校验值。
 2. 按向导选择程序和资料目录，启动伍通。使用期间请保持桌面程序运行。关掉浏览器页面后，可以从托盘重新打开伍通。
 3. 在「我的账户」用邮箱验证码登录，查看试用资格、可用额度和有效期。购买前核对页面显示的套餐、实付金额和服务约定。已付款但权益未到账时，先在「我的订单」查状态，避免再次付款。
 
@@ -58,7 +58,7 @@ Mac 版通过新版 DMG 手动更新。
 
 ## 02　安装和配对 1688 采集扩展
 
-1. 在伍通首页点「保存扩展到桌面」，或下载 [V0.3.10 扩展](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip) 并解压。保留这个文件夹，浏览器要从这里读取文件。
+1. 在伍通首页点「保存扩展到桌面」，或下载 [V0.3.10 扩展](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip) 并解压。保留这个文件夹，浏览器要从这里读取文件。
 2. 在平时登录 1688 的浏览器中打开扩展管理页。Chrome 输入 `chrome://extensions/`，Edge 输入 `edge://extensions/`。
 3. 打开开发者模式，点「加载已解压的扩展程序」，选中**直接包含 `manifest.json` 的文件夹**。同一个浏览器配置只启用一份伍通扩展。
 4. 在伍通首页按提示复制采集扩展配对码，在扩展中完成配对。刷新首页，在同一个浏览器登录 1688，打开准备好的商品详情页。
@@ -163,8 +163,8 @@ Codex 可在专属对话中设计规则和参考范图。Claude Code 单独使�
 ## 07　处理文案和图片
 
 1. 勾选商品，点「AI处理」，选择要处理的标题、卖点、属性或图片。核对件数、处理范围和服务商后点「开始处理」。相关资料会发送给所选服务商。
-2. 在右侧「状态 / 操作」看进度。可自动重试的单项最多再试一次，仍失败会留下原因，其他能处理的项目继续运行。
-3. 只想重做一项时，在对应状态旁点「重新AI」。重做单张图时，把鼠标移到图位下方的星形图标，确认是「重做AI」后再点。重新生成可能再次收费。
+2. 打开「任务明细」，分别查看文字和图片的进度。工作台的按量 API 单张生图最多等待 5 分钟，超时会跳过该张，服务商仍可能计费。看到「图片待核对」时，先检查保留的原图。
+3. 点「重新AI」可重做单项。只重做一张图时，先把鼠标移到图位下方的星形图标，核对提示。**点击「重做AI」可能直接调用模型并产生费用。** 只想查看旧图时，请打开「生成历史」。
 4. 想换回旧图，展开「生成历史」，点目标图片右下角的替换图标，再核对对应图位。也可以「本地上传图片」。
 
 遇到登录失效、额度不足或本机无法继续处理时，先解决原因再继续。已经发出去的请求在暂停或结束后仍可能返回结果。费用不明时先到「AI 配置中心 → 用量记录」核对。
@@ -237,7 +237,7 @@ Codex 可在专属对话中设计规则和参考范图。Claude Code 单独使�
 ## 备份、换机与卸载
 
 - **换电脑**　在旧电脑首页「导出数据」，在新电脑首页「导入数据」。导入前核对预览，完成后检查店铺、主结构、商品和图片。单独导出主结构只保存该功能列出的配置。
-- **卸载**　先备份并从托盘退出。通过 Windows 的已安装应用或[本版卸载程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-uninstall-V0.4.0-b0035.exe)操作，核对程序和资料目录后确认。
+- **卸载**　先备份并从托盘退出。通过 Windows 的已安装应用或[本版卸载程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-uninstall-V0.4.1-b0042.exe)操作，核对程序和资料目录后确认。
 - **联系支持**　在「设置 → 关于软件」查看客服、服务协议、隐私政策和免责声明。提供软件版本、构建号、发生页面和操作步骤。截图请遮挡密钥、验证码、配对码、回调地址和店铺隐私。
 
 <a id="cli-036"></a>

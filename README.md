@@ -4,8 +4,8 @@
 
 | 平台与版本 | 下载安装包 | 新手指南 |
 | --- | --- | --- |
-| Windows V0.4.0 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe) | [Windows 中文 V0.4.0 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-guide-V0.4.0.pdf) |
-| Mac V0.4.0 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/Wutong-0.4.0-macOS-arm64-beta.dmg) | [Mac 安装与升级](docs/USER-GUIDE.md#mac) |
+| Windows V0.4.1 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe) | [Windows 中文 V0.4.1 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-guide-V0.4.1.pdf) |
+| Mac V0.4.1 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) | [Mac 安装与升级](docs/USER-GUIDE.md#mac) |
 
 > **Mac 公开测试版**仅支持 Apple 芯片及 macOS 15 或更高版本，不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证，系统可能阻止打开。遇到拦截请停止安装，保留系统安全保护并查看 [Apple 说明](https://support.apple.com/zh-cn/102445)。
 
@@ -13,7 +13,7 @@
 
 **把 1688 货源整理成可发布的国际站商品。批量采集后，在同一个工作台处理图片与英文资料、核对售价、提交发布并跟进审核结果。**
 
-[使用指南](docs/USER-GUIDE.md) · [从旧版升级](docs/USER-GUIDE.md#upgrade) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035) · [版本历史](#版本更新历史)
+[使用指南](docs/USER-GUIDE.md) · [从旧版升级](docs/USER-GUIDE.md#upgrade) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042) · [版本历史](#版本更新历史)
 
 同一伍通账号在两端共用套餐和额度。商品资料保存在本机，换机请先备份，再在新设备首页用「导入数据」恢复并核对。
 
@@ -67,11 +67,11 @@
 
 ## 扩展安装
 
-- **Windows 和 Mac**　[采集扩展 V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip) · [安装与配对步骤](docs/USER-GUIDE.md#extension)
+- **Windows 和 Mac**　[采集扩展 V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip) · [安装与配对步骤](docs/USER-GUIDE.md#extension)
 
 ## AI 服务与平台授权
 
-- Windows V0.4.0 可连接 7 个本机工具（CLI）和 9 个内置 API 通道。用 AI 制定规则时，先连接一个本机工具。其他兼容 OpenAI 的服务可通过「添加其他 API」接入。[查看配置方法](docs/USER-GUIDE.md#ai)
+- Windows V0.4.1 可连接 7 个本机工具（CLI）和 9 个内置 API 通道。用 AI 制定规则时，先连接一个本机工具。其他兼容 OpenAI 的服务可通过「添加其他 API」接入。[查看配置方法](docs/USER-GUIDE.md#ai)
 - 实际可用模型、调用成本、模型权限、地区和服务可用性由对应 AI 服务商决定。AI 费用不在软件套餐内；使用者应遵守对应服务的条款。
 - 国际站发品使用商家有权操作的店铺及平台批准的应用权限。进入首页「店铺 API 申请」指南，按官方平台要求申请，随后在设置中连接店铺。
 - AI 输出需要人工核对。请确认使用的供应商图片、商品资料和品牌信息拥有合法使用权限。平台最终审核以平台结果为准。
@@ -123,10 +123,12 @@
 
 ## 版本更新历史
 
-**V0.4.0 · Windows 正式版、Mac 公开测试版** 新增 AI 配置中心，可分别选择文字、生图和抠图模型，按已知单价估算单条费用。创建主结构时自动列出国际站类目必填项。批量处理时，单项失败不影响其他商品。工作台可换回历史图片，重新发布前可查看改动。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035)
+**V0.4.1 · Windows 正式版、Mac 公开测试版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
 <details>
 <summary>查看历史版本</summary>
+
+**V0.4.0 · Windows 正式版、Mac 公开测试版** 新增 AI 配置中心，可分别选择文字、生图和抠图模型，按已知单价估算单条费用。创建主结构时自动列出国际站类目必填项。批量处理时，单项失败不影响其他商品。工作台可换回历史图片，重新发布前可查看改动。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035)
 
 **V0.3.9 · Windows 正式版、Mac 公开测试版** 新增按品类设置商品分组、销售单位和数量优惠的功能。修复其他品类商品可能误用仿真花类目、属性和图文规则的问题。请同步更新 1688 采集扩展。修复已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013)
 
@@ -154,6 +156,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
+| V0.4.1 | 修复了已知问题。 | Windows 正式版、Mac 公开测试版 |
 | V0.4.0 | 新增 AI 配置中心，自动列出类目必填项，支持从生成历史换图。 | Windows 正式版、Mac 公开测试版 |
 | V0.3.9 | 新增按品类配置商品资料和报价规则。修复已知问题。 | Windows 正式版 · Mac 公开测试版 |
 | V0.3.8 | 修复已知问题。 | Windows 正式版 · Mac 公开测试版 |

@@ -1,8 +1,8 @@
 <p align="right"><a href="USER-GUIDE.md"><img src="../assets/chinese.svg" height="34" alt="简体中文指南"></a></p>
 
-# Wutong Trade Assistant · V0.4.0 user guide
+# Wutong Trade Assistant · V0.4.1 user guide
 
-[Product overview](../README.en.md) · [Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe) · [Windows quick start PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-guide-V0.4.0.pdf) · [Mac installation and upgrades](#mac)
+[Product overview](../README.en.md) · [Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe) · [Windows quick start PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-guide-V0.4.1.pdf) · [Mac installation and upgrades](#mac)
 
 **Start with one representative product.** Use it to design rules for the category, then collect the same link in the workspace to review the result. To practice without publishing, stop after saving changes in step 8. Confirming publication sends the listing to your real store.
 
@@ -21,18 +21,18 @@ The Chinese text in parentheses matches the controls in the Windows app.
 ## Upgrade on Windows
 
 1. Save changes in the workspace. Let collection, AI and publishing jobs finish. Export data (导出数据) on Home, store the backup securely and note your current data folder.
-2. In Settings → Software Update (设置 → 软件更新), check for updates (检查更新), choose Update software (更新软件), then launch the installer (启动安装程序) after verification. You can also download [this installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe).
+2. In Settings → Software Update (设置 → 软件更新), check for updates (检查更新), choose Update software (更新软件), then launch the installer (启动安装程序) after verification. You can also download [this installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe).
 3. Quit Wutong from the Windows system tray. Install under the same Windows account and keep the existing program and data folders. You can install over the previous version.
-4. Under Software Update → Version information (版本信息), verify **V0.4.0 · b0035**. Check your stores, profiles and workspace products.
-5. Check the collector in your browser’s extension manager. Keep **0.3.10** if already installed. For an older copy, unpack the [new ZIP](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip) into the original extension folder, replacing the previous files. Keep `manifest.json` at the top level of that folder. Reload the extension and refresh Wutong and any open 1688 pages.
+4. Under Software Update → Version information (版本信息), verify **V0.4.1 · b0042**. Check your stores, profiles and workspace products.
+5. Check the collector in your browser’s extension manager. Keep **0.3.10** if already installed. For an older copy, unpack the [new ZIP](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip) into the original extension folder, replacing the previous files. Keep `manifest.json` at the top level of that folder. Reload the extension and refresh Wutong and any open 1688 pages.
 
 <a id="mac"></a>
 ## Mac installation and upgrades
 
-**The V0.4.0 public beta requires Apple silicon and macOS 15 or later.** Intel Macs are unsupported. The app has an ad hoc signature and has not been signed with an Apple Developer ID or notarized. If macOS blocks the app, stop and keep your security settings in place.
+**The V0.4.1 public beta requires Apple silicon and macOS 15 or later.** Intel Macs are unsupported. The app has an ad hoc signature and has not been signed with an Apple Developer ID or notarized. If macOS blocks the app, stop and keep your security settings in place.
 
 1. When upgrading, save your work, wait for tasks to finish and back up with Export Data (导出数据) on Home. Quit Wutong from the Mac menu bar. New users can start at step 2.
-2. Open the [Mac beta DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/Wutong-0.4.0-macOS-arm64-beta.dmg) and drag Wutong.app to Applications. When upgrading, replace the old app and keep the data folder. Eject the disk image and open Wutong from Applications.
+2. Open the [Mac beta DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) and drag Wutong.app to Applications. When upgrading, replace the old app and keep the data folder. Eject the disk image and open Wutong from Applications.
 3. Sign in with an email code in My Account (我的账户) and keep Wutong running in the menu bar. [Install and pair the V0.3.10 collector](#extension). Follow the same store, AI rule and publishing steps below.
 
 Upgrade the Mac app manually using the latest DMG.
@@ -43,7 +43,7 @@ Upgrade the Mac app manually using the latest DMG.
 
 Prepare a 64-bit Windows 10 or 11 PC, an email address, Chrome or Edge with access to 1688, and an Alibaba.com store you have permission to manage.
 
-1. Use the Windows installer on [this release page](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035). It has no Windows publisher signature. If Windows reports an unknown publisher, check the source and compare the file with the checksum on the release page.
+1. Use the Windows installer on [this release page](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042). It has no Windows publisher signature. If Windows reports an unknown publisher, check the source and compare the file with the checksum on the release page.
 2. Choose the program and data folders. Start Wutong and leave the desktop program running while you work. Reopen the workspace from the system tray if you close the browser.
 3. Sign in under My Account (我的账户) using the code sent to your email. Check trial eligibility, quota and expiry. Review the price and service terms before ordering. If a payment is pending, check My Orders (我的订单) before paying again.
 
@@ -60,7 +60,7 @@ Prepare a 64-bit Windows 10 or 11 PC, an email address, Chrome or Edge with acce
 
 ## 02　Install and pair the 1688 collector
 
-1. On Home, select Save extension to desktop (保存扩展到桌面) or unzip the [V0.3.10 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip). Keep the folder in place.
+1. On Home, select Save extension to desktop (保存扩展到桌面) or unzip the [V0.3.10 collector](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip). Keep the folder in place.
 2. Use the browser profile you normally use for 1688. Open `chrome://extensions/` in Chrome or `edge://extensions/` in Edge.
 3. Enable developer mode, select Load unpacked and choose the **folder that directly contains `manifest.json`**. Enable only one Wutong collector in that browser profile.
 4. Copy the collector pairing code from Wutong Home and enter it in the extension. Refresh Home, sign in to 1688 in the same browser and open a product page.
@@ -165,8 +165,8 @@ The workspace batch and items waiting to join it can total up to 50 products. Th
 ## 07　Prepare copy and images
 
 1. Select products, click AI处理 and choose the text, attributes and images to process. Verify the number of items, scope and providers before choosing 开始处理. Providers will receive the data they need.
-2. Follow progress in 状态 / 操作. Eligible tasks retry once. If that fails, Wutong keeps the reason and continues other tasks that can run.
-3. Use 重新AI next to an item to retry it. For one image, hover over the star icon below the image, check that it says 重做AI and confirm. A new call can incur another charge.
+2. Open 任务明细 to track text and images separately. When you use a metered API in the workspace, Wutong waits up to five minutes for each image. It skips the image on timeout, but the provider may still charge for the request. If you see 图片待核对, review the original image.
+3. Use 重新AI to retry an item. For a single image, hover over the star below the image and check its label. **Clicking 重做AI can immediately call the model and incur a charge.** To view earlier images, open 生成历史.
 4. To restore an earlier result, expand 生成历史 and select the replacement icon at the lower right of the desired image. Check the corresponding slot. You can also upload a local image (本地上传图片).
 
 Resolve expired logins, insufficient balance or local problems before resuming. A request already sent can return after you pause or stop the queue. Check AI 配置中心 → 用量记录 if a charge is unclear.
@@ -239,7 +239,7 @@ Verify the ID, edit and save. Review the changes and quota notice in the confirm
 ## Backup, transfer and removal
 
 - **Change computers.** Export data (导出数据) on the old computer. Import (导入数据) on the new one. Check the preview, then verify stores, profiles, products and images. Exporting one profile covers only that configuration.
-- **Uninstall.** Back up data and quit from the system tray. Use Windows Installed Apps or the [uninstaller](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-uninstall-V0.4.0-b0035.exe). Check the folders before confirming.
+- **Uninstall.** Back up data and quit from the system tray. Use Windows Installed Apps or the [uninstaller](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-uninstall-V0.4.1-b0042.exe). Check the folders before confirming.
 - **Get help.** Settings → About (设置 → 关于软件) lists support contacts, the agreement, privacy policy and disclaimer. Include your version, build, screen and steps. Redact keys, verification codes, pairing codes, callback URLs and private store information.
 
 <a id="cli-036"></a>

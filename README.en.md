@@ -4,8 +4,8 @@
 
 | Platform | Download | Quick start |
 | --- | --- | --- |
-| Windows V0.4.0 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-setup-V0.4.0-b0035.exe) | [Windows V0.4.0 PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-guide-V0.4.0.pdf) |
-| Mac V0.4.0 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/Wutong-0.4.0-macOS-arm64-beta.dmg) | [Mac installation and upgrades](docs/USER-GUIDE.en.md#mac) |
+| Windows V0.4.1 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe) | [Windows V0.4.1 PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-guide-V0.4.1.pdf) |
+| Mac V0.4.1 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) | [Mac installation and upgrades](docs/USER-GUIDE.en.md#mac) |
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
@@ -13,7 +13,7 @@
 
 **Prepare Alibaba.com listings from 1688 products. Collect in batches, edit images and English copy, check prices, publish and track review results in one workspace.**
 
-[User guide](docs/USER-GUIDE.en.md) · [Upgrade from an earlier version](docs/USER-GUIDE.en.md#upgrade) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035) · [Version history](#version-history)
+[User guide](docs/USER-GUIDE.en.md) · [Upgrade from an earlier version](docs/USER-GUIDE.en.md#upgrade) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042) · [Version history](#version-history)
 
 Your account, plan and credits work on both platforms. Product files stay on each computer. To move them, back up first, then use 导入数据 (Import Data) on the new computer and check the results.
 
@@ -67,11 +67,11 @@ Start by [connecting your store and creating a category profile](docs/USER-GUIDE
 
 ## Collector extension
 
-- **Windows and Mac** · [Collector V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.0-b0035/wutong-1688-V0.3.10.zip) · [Installation and pairing](docs/USER-GUIDE.en.md#extension)
+- **Windows and Mac** · [Collector V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip) · [Installation and pairing](docs/USER-GUIDE.en.md#extension)
 
 ## AI services and platform authorization
 
-- Windows V0.4.0 supports 7 local command-line tools (CLIs) and 9 built-in API connections. Connect a CLI to have your primary AI draft rules. Use **Add other APIs** for additional OpenAI-compatible services. [Setup instructions](docs/USER-GUIDE.en.md#ai)
+- Windows V0.4.1 supports 7 local command-line tools (CLIs) and 9 built-in API connections. Connect a CLI to have your primary AI draft rules. Use **Add other APIs** for additional OpenAI-compatible services. [Setup instructions](docs/USER-GUIDE.en.md#ai)
 - Model availability, permissions, region, pricing and service availability depend on the AI provider. The software plan does not include third-party AI fees; comply with the provider's terms.
 - Publishing requires a store you are authorized to manage and application permissions approved by Alibaba.com. The Home store API guide explains the application and connection steps.
 - Review generated results manually. Use supplier images, product information and brands only with appropriate rights. The platform makes the final review and listing decision.
@@ -123,10 +123,12 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
-**V0.4.0 · Windows stable, Mac public beta** Choose separate models for text, image generation and background removal in the new AI settings, and see a per-product estimate based on available prices. New profiles list the required Alibaba.com category attributes. A failed item no longer stops the rest of a batch. Restore earlier images and review changes before republishing. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035)
+**V0.4.1 · Windows stable, Mac public beta** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
 <details>
 <summary>View earlier releases</summary>
+
+**V0.4.0 · Windows stable, Mac public beta** Choose separate models for text, image generation and background removal in the new AI settings, and see a per-product estimate based on available prices. New profiles list the required Alibaba.com category attributes. A failed item no longer stops the rest of a batch. Restore earlier images and review changes before republishing. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.0-b0035)
 
 **V0.3.9 · Windows stable and Mac public beta** Set product groups, sales units, and volume discounts by category. Fixed an issue where unrelated products could inherit artificial flower categories, attributes, or content rules. Update the 1688 collector as well. Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.3.9-b0013)
 
@@ -154,6 +156,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 | Version | Highlights | Status |
 | --- | --- | --- |
+| V0.4.1 | Fixed known issues. | Windows stable, Mac public beta |
 | V0.4.0 | New AI settings, required category attributes and image history. | Windows stable, Mac public beta |
 | V0.3.9 | Category-specific listing rules and pricing. Fixed known issues. | Windows stable · Mac public beta |
 | V0.3.8 | Fixed known issues. | Windows stable · Mac public beta |
