@@ -4,7 +4,7 @@
 
 | 平台与版本 | 下载安装包 | 新手指南 |
 | --- | --- | --- |
-| Windows V0.4.1 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe) | [Windows 中文 V0.4.1 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-guide-V0.4.1.pdf) |
+| Windows V0.4.2 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe) | [Windows 中文 V0.4.2 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-guide-V0.4.2.pdf) |
 | Mac V0.4.1 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) | [Mac 安装与升级](docs/USER-GUIDE.md#mac) |
 
 > **Mac 公开测试版**仅支持 Apple 芯片及 macOS 15 或更高版本，不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证，系统可能阻止打开。遇到拦截请停止安装，保留系统安全保护并查看 [Apple 说明](https://support.apple.com/zh-cn/102445)。
@@ -13,7 +13,7 @@
 
 **把 1688 货源整理成可发布的国际站商品。批量采集后，在同一个工作台处理图片与英文资料、核对售价、提交发布并跟进审核结果。**
 
-[使用指南](docs/USER-GUIDE.md) · [从旧版升级](docs/USER-GUIDE.md#upgrade) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042) · [版本历史](#版本更新历史)
+[使用指南](docs/USER-GUIDE.md) · [从旧版升级](docs/USER-GUIDE.md#upgrade) · [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044) · [版本历史](#版本更新历史)
 
 同一伍通账号在两端共用套餐和额度。商品资料保存在本机，换机请先备份，再在新设备首页用「导入数据」恢复并核对。
 
@@ -31,7 +31,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| Windows | 先保存工作、等任务结束并退出旧版。按向导分别选择程序目录和用户资料目录，再选择是否创建桌面快捷方式、安装后是否立即启动。 |
+| Windows | 首次安装点「立即安装」，选择目录时点「自定义安装」。升级前先保存修改、等任务完成并备份。安装器会关闭伍通，完成后自动重开。 |
 | Mac | 打开 DMG，将 Wutong.app 拖到「应用程序」。拷贝完成后推出磁盘映像，从「应用程序」打开伍通。 |
 | 浏览器 | Google Chrome 或 Microsoft Edge（采集扩展） |
 | 首次使用 | 查看首页「五步上手」，邮箱登录、领取试用额度或选购套餐，配置扩展、店铺及 AI 通道 |
@@ -67,11 +67,11 @@
 
 ## 扩展安装
 
-- **Windows 和 Mac**　[采集扩展 V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip) · [安装与配对步骤](docs/USER-GUIDE.md#extension)
+在伍通首页选择「安装采集扩展」，点**「保存扩展到桌面」**。在 Chrome 或 Edge 加载刚保存的文件夹，保留该文件夹。Windows 版刷新首页后，按提示点「允许」。[查看步骤](docs/USER-GUIDE.md#extension)
 
 ## AI 服务与平台授权
 
-- Windows V0.4.1 可连接 7 个本机工具（CLI）和 9 个内置 API 通道。用 AI 制定规则时，先连接一个本机工具。其他兼容 OpenAI 的服务可通过「添加其他 API」接入。[查看配置方法](docs/USER-GUIDE.md#ai)
+- Windows V0.4.2 可连接 7 个本机工具（CLI）和 9 个内置 API 通道。用 AI 制定规则时，先连接一个本机工具。其他兼容 OpenAI 的服务可通过「添加其他 API」接入。[查看配置方法](docs/USER-GUIDE.md#ai)
 - 实际可用模型、调用成本、模型权限、地区和服务可用性由对应 AI 服务商决定。AI 费用不在软件套餐内；使用者应遵守对应服务的条款。
 - 国际站发品使用商家有权操作的店铺及平台批准的应用权限。进入首页「店铺 API 申请」指南，按官方平台要求申请，随后在设置中连接店铺。
 - AI 输出需要人工核对。请确认使用的供应商图片、商品资料和品牌信息拥有合法使用权限。平台最终审核以平台结果为准。
@@ -80,7 +80,7 @@
 
 ## 软件更新
 
-**Windows**　软件启动后可检查新版本，亦可在「设置 → 软件更新」或 Windows 托盘菜单「检查更新」手动检查。下载更新后校验发布清单与安装文件，再按提示进入安装向导。
+**Windows**　在「设置 → 软件更新」点「检查更新」和「更新软件」，再点「确认更新」。伍通会下载并校验安装包，退出后显示安装进度，完成后自动重开。从旧版升级时，若出现「启动安装程序」，请点一次。
 
 **Mac 公开测试版**　保存工作，等待采集、AI 和发品任务结束。回到首页点「导出数据」备份，再从顶部菜单栏选择「退出伍通外贸助手」。从[官方发行页](https://github.com/nf2huochao/wutong-fpzs/releases)下载新版 DMG，核对系统要求后手动替换「应用程序」里的 Wutong.app。
 
@@ -93,9 +93,9 @@
 
 ## 常见问题
 
-**扩展未连接？** 确认桌面助手已启动、伍通账户已登录、浏览器扩展启用且已配对，并按软件首页安装指南排查。
+**扩展未连接？** 确认已登录伍通，扩展与 1688 使用同一浏览器配置。刷新伍通首页，点「连接采集扩展」并允许连接。旧版或连接失败时，可在扩展安装指南中查看手动配对方法。
 
-**其他本机浏览器提示未配对？** 在 Windows 托盘或 Mac 顶部菜单栏点伍通图标，选择「配对其他浏览器」，按提示在受信任的本机浏览器打开。请勿分享一次性链接。1688 采集扩展需要单独使用首页的扩展配对码。
+**其他本机浏览器提示未配对？** 从 Windows 托盘或 Mac 菜单栏选择「配对其他浏览器」，在受信任的本机浏览器中打开一次性链接。浏览器配对和采集扩展连接是两个步骤。请勿分享链接或配对码。
 
 **采集完能直接发布吗？** 采集只是获取资料。先核对缺项、类目、商品内容、图片、规格及售价，保存修改；正式发布需通过就绪检查。仍不完整时可在商品工作台保存资料并继续完善。
 
@@ -122,6 +122,8 @@
 本仓库是伍通外贸助手的公开发行及更新仓库，仅用于提供产品说明、用户指南、发行说明和各平台安装包，不包含软件源码，不授予开源许可。软件以实际授权与服务协议为准。第三方组件依各自许可使用，相关声明随正式安装程序提供。
 
 ## 版本更新历史
+
+**V0.4.2 · Windows 正式版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
 
 **V0.4.1 · Windows 正式版、Mac 公开测试版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
@@ -156,6 +158,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
+| V0.4.2 | 修复了已知问题。 | Windows 正式版 |
 | V0.4.1 | 修复了已知问题。 | Windows 正式版、Mac 公开测试版 |
 | V0.4.0 | 新增 AI 配置中心，自动列出类目必填项，支持从生成历史换图。 | Windows 正式版、Mac 公开测试版 |
 | V0.3.9 | 新增按品类配置商品资料和报价规则。修复已知问题。 | Windows 正式版 · Mac 公开测试版 |

@@ -4,7 +4,7 @@
 
 | Platform | Download | Quick start |
 | --- | --- | --- |
-| Windows V0.4.1 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-setup-V0.4.1-b0042.exe) | [Windows V0.4.1 PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-guide-V0.4.1.pdf) |
+| Windows V0.4.2 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe) | [Windows V0.4.2 PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-guide-V0.4.2.pdf) |
 | Mac V0.4.1 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) | [Mac installation and upgrades](docs/USER-GUIDE.en.md#mac) |
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
@@ -13,7 +13,7 @@
 
 **Prepare Alibaba.com listings from 1688 products. Collect in batches, edit images and English copy, check prices, publish and track review results in one workspace.**
 
-[User guide](docs/USER-GUIDE.en.md) · [Upgrade from an earlier version](docs/USER-GUIDE.en.md#upgrade) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042) · [Version history](#version-history)
+[User guide](docs/USER-GUIDE.en.md) · [Upgrade from an earlier version](docs/USER-GUIDE.en.md#upgrade) · [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044) · [Version history](#version-history)
 
 Your account, plan and credits work on both platforms. Product files stay on each computer. To move them, back up first, then use 导入数据 (Import Data) on the new computer and check the results.
 
@@ -31,7 +31,7 @@ Wutong keeps original supplier data separate, reuses merchant-defined category s
 
 | Item | Details |
 | --- | --- |
-| Windows | Before upgrading, save your work, wait for tasks to finish and exit Wutong. Choose separate folders for the app and your data. You can create a desktop shortcut and launch Wutong when setup finishes. |
+| Windows | Select 立即安装 to install, or 自定义安装 to choose folders. Before upgrading, save your work, wait for tasks to finish and back up. The installer closes and reopens Wutong. |
 | Mac | Open the DMG and drag Wutong.app to Applications. Once copying finishes, eject the disk image and open Wutong from Applications. |
 | Browser | Google Chrome or Microsoft Edge for the collector extension |
 | First use | Follow the Home onboarding guide: email sign-in, trial or plan, extension, store authorization and AI / category settings. |
@@ -67,11 +67,11 @@ Start by [connecting your store and creating a category profile](docs/USER-GUIDE
 
 ## Collector extension
 
-- **Windows and Mac** · [Collector V0.3.10](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/wutong-1688-V0.3.10.zip) · [Installation and pairing](docs/USER-GUIDE.en.md#extension)
+On Home, choose 安装采集扩展 and click **保存扩展到桌面** (Save extension to desktop). Load the saved folder in Chrome or Edge and keep it in place. On Windows, refresh Home and click 允许 (Allow) when prompted. [See instructions](docs/USER-GUIDE.en.md#extension)
 
 ## AI services and platform authorization
 
-- Windows V0.4.1 supports 7 local command-line tools (CLIs) and 9 built-in API connections. Connect a CLI to have your primary AI draft rules. Use **Add other APIs** for additional OpenAI-compatible services. [Setup instructions](docs/USER-GUIDE.en.md#ai)
+- Windows V0.4.2 supports 7 local command-line tools (CLIs) and 9 built-in API connections. Connect a CLI to have your primary AI draft rules. Use **Add other APIs** for additional OpenAI-compatible services. [Setup instructions](docs/USER-GUIDE.en.md#ai)
 - Model availability, permissions, region, pricing and service availability depend on the AI provider. The software plan does not include third-party AI fees; comply with the provider's terms.
 - Publishing requires a store you are authorized to manage and application permissions approved by Alibaba.com. The Home store API guide explains the application and connection steps.
 - Review generated results manually. Use supplier images, product information and brands only with appropriate rights. The platform makes the final review and listing decision.
@@ -80,7 +80,7 @@ Wutong is independently operated and is not an official Alibaba, 1688, OpenAI or
 
 ## Software updates
 
-**Windows** — The app can check for updates on startup. You may also use Settings → Software Update or the Windows tray menu. After downloading, the app verifies the release manifest and installer before prompting you to launch the installation wizard.
+**Windows**　Go to Settings → Software Update, check for updates, select 更新软件 and confirm with 确认更新. Wutong downloads and verifies the installer, closes, shows installation progress and reopens. Older versions may also ask you to click 启动安装程序 (Launch installer).
 
 **Mac public beta** — Save edits and wait for collection, AI and publishing to finish. Select 导出数据 (Export Data) on Home to back up your workspace. Choose 退出伍通外贸助手 (Quit) in the menu bar. Get the new DMG from [Releases](https://github.com/nf2huochao/wutong-fpzs/releases), check compatibility and manually replace Wutong.app in Applications.
 
@@ -93,9 +93,9 @@ Wutong is independently operated and is not an official Alibaba, 1688, OpenAI or
 
 ## Frequently asked questions
 
-**Extension not connected?** Start the desktop assistant, sign in, enable and pair the matching collection extension, then follow the in-app installation guide.
+**Collector disconnected?** Sign in to Wutong. Use the same browser profile for the extension and 1688. Refresh Home and select 连接采集扩展, then allow the connection. Older versions can use manual pairing in the installation guide.
 
-**Another browser needs pairing?** Select 配对其他浏览器 (Pair Another Browser) from the Windows tray or Mac menu bar and follow the prompts in a trusted browser on this computer. Keep the one-time link private. The 1688 extension uses its own pairing code from Home.
+**Another browser needs pairing?** Choose 配对其他浏览器 in the Windows tray or Mac menu bar. Open the one-time link in a trusted browser on this computer. Connect the collector separately. Keep all links and codes private.
 
 **Can I publish immediately after collection?** Collection retrieves source data. Review missing items, category, content, images, specifications and sale prices, then save. Formal publishing is available when the local readiness criteria are met.
 
@@ -122,6 +122,8 @@ Wutong is gradually developing its trade software series. The Product Listing Ce
 This is the public software distribution and update repository for Wutong Trade Assistant. It provides product documentation, user guidance, release notes and installers for Windows and Mac. It does not distribute application source code or grant an open-source license. Use is subject to the actual authorization and applicable service agreement. Third-party licenses and notices accompany the official installer.
 
 ## Version history
+
+**V0.4.2 · Windows stable** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
 
 **V0.4.1 · Windows stable, Mac public beta** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
@@ -156,6 +158,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 | Version | Highlights | Status |
 | --- | --- | --- |
+| V0.4.2 | Fixed known issues. | Windows stable |
 | V0.4.1 | Fixed known issues. | Windows stable, Mac public beta |
 | V0.4.0 | New AI settings, required category attributes and image history. | Windows stable, Mac public beta |
 | V0.3.9 | Category-specific listing rules and pricing. Fixed known issues. | Windows stable · Mac public beta |
