@@ -1,6 +1,6 @@
 <p align="right"><a href="USER-GUIDE.md"><img src="../assets/chinese.svg" height="34" alt="简体中文指南"></a></p>
 
-# Wutong Trade Assistant · V0.4.2 user guide
+# Wutong Trade Assistant · 0.4.2 user guide
 
 [Product overview](../README.en.md) · [Windows installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe) · [Windows quick start PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-guide-V0.4.2.pdf) · [Mac installation and upgrades](#mac)
 
@@ -23,7 +23,7 @@ The Chinese text in parentheses matches the controls in the Windows app.
 1. Save changes in the workspace. Let collection, AI and publishing jobs finish. Export data (导出数据) on Home, store the backup securely and note your current data folder.
 2. In Settings → Software Update, select 检查更新, 更新软件 and 确认更新. If the old app shows 启动安装程序, click it once. You can also open [the installer](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe) directly.
 3. Use the same Windows account. When the installer finds your installation, it closes Wutong, keeps your folders and reopens the app. The progress bar follows file writes and setup steps. If tasks are busy, let them finish before retrying. Your PC stays on.
-4. Under Software Update → Version information (版本信息), verify **V0.4.2 · b0044**. Check your stores, profiles and workspace products.
+4. Under Software Update → Version information (版本信息), verify **0.4.2**. Check your stores, profiles and workspace products.
 5. Keep using a working collector. If Home prompts you to update, select 保存扩展到桌面. Copy the contents of the new folder into the original extension folder, replacing matching files. Reload the extension and refresh Wutong and open 1688 tabs.
 
 <a id="mac"></a>

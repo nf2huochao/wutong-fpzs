@@ -123,7 +123,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
-**V0.4.2 · Windows stable** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
+**0.4.2 · Windows stable** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
 
 **V0.4.1 · Windows stable, Mac public beta** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
@@ -158,7 +158,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 | Version | Highlights | Status |
 | --- | --- | --- |
-| V0.4.2 | Fixed known issues. | Windows stable |
+| 0.4.2 | Fixed known issues. | Windows stable |
 | V0.4.1 | Fixed known issues. | Windows stable, Mac public beta |
 | V0.4.0 | New AI settings, required category attributes and image history. | Windows stable, Mac public beta |
 | V0.3.9 | Category-specific listing rules and pricing. Fixed known issues. | Windows stable · Mac public beta |
@@ -173,4 +173,4 @@ This is the public software distribution and update repository for Wutong Trade 
 
 </details>
 
-Subsequent fixes within the same display version use distinct build identifiers. See [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) for the actual release date, build and change log.
+See [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) for release dates and notes.

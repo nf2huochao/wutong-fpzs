@@ -1,6 +1,6 @@
 <p align="right"><a href="USER-GUIDE.en.md"><img src="../assets/english.svg" height="34" alt="English guide"></a></p>
 
-# 伍通外贸助手 · V0.4.2 使用指南
+# 伍通外贸助手 · 0.4.2 使用指南
 
 [返回首页](../README.md) · [Windows 安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe) · [Windows 新手指南 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-guide-V0.4.2.pdf) · [Mac 安装与升级](#mac)
 
@@ -21,7 +21,7 @@
 1. 在商品工作台保存修改，等采集、AI 处理和发品任务结束。回到首页点「导出数据」，把备份放在安全的位置，记下原资料目录。
 2. 在「设置 → 软件更新」点「检查更新」和「更新软件」，再点「确认更新」。旧版若出现「启动安装程序」，请点一次。也可以直接打开[本版安装程序](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe)。
 3. 用原 Windows 账户升级。检测到原安装后，安装器自动关闭伍通，沿用原目录并重开软件。进度条按文件写入量和安装步骤推进。若有任务未结束，请等任务完成后再试。电脑不会重启。
-4. 打开「设置 → 软件更新 → 版本信息」，核对 **V0.4.2 · b0044**。再核对店铺、主结构和工作台里的商品。
+4. 打开「设置 → 软件更新 → 版本信息」，核对 **0.4.2**。再核对店铺、主结构和工作台里的商品。
 5. 扩展连接正常时可继续使用。若首页提示更新，点「保存扩展到桌面」。把新文件夹内的文件复制到原扩展目录，替换同名文件。到浏览器扩展管理页点「重新加载」，再刷新伍通和已打开的 1688 页面。
 
 <a id="mac"></a>

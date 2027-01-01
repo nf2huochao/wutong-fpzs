@@ -123,7 +123,7 @@
 
 ## 版本更新历史
 
-**V0.4.2 · Windows 正式版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
+**0.4.2 · Windows 正式版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
 
 **V0.4.1 · Windows 正式版、Mac 公开测试版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
@@ -158,7 +158,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
-| V0.4.2 | 修复了已知问题。 | Windows 正式版 |
+| 0.4.2 | 修复了已知问题。 | Windows 正式版 |
 | V0.4.1 | 修复了已知问题。 | Windows 正式版、Mac 公开测试版 |
 | V0.4.0 | 新增 AI 配置中心，自动列出类目必填项，支持从生成历史换图。 | Windows 正式版、Mac 公开测试版 |
 | V0.3.9 | 新增按品类配置商品资料和报价规则。修复已知问题。 | Windows 正式版 · Mac 公开测试版 |
@@ -173,4 +173,4 @@
 
 </details>
 
-同一展示版本内的后续修复使用独立构建编号。正式发行日期、构建编号和变更明细以 [Releases](https://github.com/nf2huochao/wutong-fpzs/releases) 为准。
+发布日期和更新说明见 [Releases](https://github.com/nf2huochao/wutong-fpzs/releases)。
