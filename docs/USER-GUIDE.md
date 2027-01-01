@@ -27,13 +27,13 @@
 <a id="mac"></a>
 ## Mac 安装与升级
 
-**V0.4.1 公开测试版仅支持 Apple 芯片和 macOS 15 或更高版本。** 不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证。如果系统阻止打开，请停止安装，保留系统安全设置。
+**0.4.2 公开测试版仅支持 Apple 芯片和 macOS 15 或更高版本。** 不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证。如果系统阻止打开，请停止安装，保留系统安全设置。
 
 1. 升级前，保存修改并等待任务结束。在首页点「导出数据」备份，再从 Mac 顶部菜单栏退出伍通。首次安装可直接从下一步开始。
-2. 打开 [Mac 测试版 DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg)，将 Wutong.app 拖进「应用程序」。升级时替换旧应用，保留原资料目录。拷贝完成后推出磁盘映像，从「应用程序」打开伍通。
-3. 在「我的账户」用邮箱验证码登录，保持伍通在菜单栏运行。按[扩展安装步骤](#extension)保存并加载内置扩展。Mac 测试版按首页提示手动配对。
+2. 打开 [Mac 测试版 DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/Wutong-0.4.2-macOS-arm64-beta.dmg)，将 Wutong.app 拖进「应用程序」。升级时替换旧应用，保留原资料目录。拷贝完成后推出磁盘映像，从「应用程序」打开伍通。
+3. 在「我的账户」用邮箱验证码登录，保持伍通在菜单栏运行。按[扩展安装步骤](#extension)保存并加载内置扩展。在同一浏览器中刷新伍通首页并点击「允许」。未出现提示或连接失败时，可手动配对。
 
-Mac 版通过新版 DMG 手动更新。
+Mac 版通过新版 DMG 手动更新。进入「设置 → 软件更新」核对当前版本为 **0.4.2**。若浏览器未能自动复制配对码或地址，请按 Command + C。
 
 <a id="install"></a>
 

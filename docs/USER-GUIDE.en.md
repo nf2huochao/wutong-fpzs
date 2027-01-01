@@ -29,13 +29,13 @@ The Chinese text in parentheses matches the controls in the Windows app.
 <a id="mac"></a>
 ## Mac installation and upgrades
 
-**The V0.4.1 public beta requires Apple silicon and macOS 15 or later.** Intel Macs are unsupported. The app has an ad hoc signature and has not been signed with an Apple Developer ID or notarized. If macOS blocks the app, stop and keep your security settings in place.
+**The 0.4.2 public beta requires Apple silicon and macOS 15 or later.** Intel Macs are unsupported. The app has an ad hoc signature and has not been signed with an Apple Developer ID or notarized. If macOS blocks the app, stop and keep your security settings in place.
 
 1. When upgrading, save your work, wait for tasks to finish and back up with Export Data (导出数据) on Home. Quit Wutong from the Mac menu bar. New users can start at step 2.
-2. Open the [Mac beta DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) and drag Wutong.app to Applications. When upgrading, replace the old app and keep the data folder. Eject the disk image and open Wutong from Applications.
-3. Sign in under My Account using your email code. Keep Wutong running in the menu bar. [Save and load the bundled collector](#extension), then follow the Mac beta prompts to pair it manually.
+2. Open the [Mac beta DMG](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/Wutong-0.4.2-macOS-arm64-beta.dmg) and drag Wutong.app to Applications. When upgrading, replace the old app and keep the data folder. Eject the disk image and open Wutong from Applications.
+3. Sign in under My Account using your email code. Keep Wutong running in the menu bar. [Save and load the bundled collector](#extension), then refresh Home in the same browser and select 允许 (Allow). Use manual pairing only if the connection prompt is unavailable or the connection fails.
 
-Upgrade the Mac app manually using the latest DMG.
+Use a new DMG for each Mac update. Open Settings → Software Update to verify version **0.4.2**. If the browser cannot copy a code or address automatically, press Command + C.
 
 <a id="install"></a>
 

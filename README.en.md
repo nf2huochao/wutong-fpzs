@@ -5,7 +5,7 @@
 | Platform | Download | Quick start |
 | --- | --- | --- |
 | Windows V0.4.2 · 10 / 11 · 64-bit | [Windows installer (EXE)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe) | [Windows V0.4.2 PDF in Chinese](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-guide-V0.4.2.pdf) |
-| Mac V0.4.1 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) | [Mac installation and upgrades](docs/USER-GUIDE.en.md#mac) |
+| Mac 0.4.2 public beta · Apple silicon · macOS 15+ | [Mac beta (DMG)](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/Wutong-0.4.2-macOS-arm64-beta.dmg) | [Mac installation and upgrades](docs/USER-GUIDE.en.md#mac) |
 
 > **Mac public beta** requires Apple silicon and macOS 15 or later. Intel Macs are unsupported. The app has an ad hoc signature only, with no Apple Developer ID signature or notarization. If macOS blocks it, stop installation, keep security protections enabled and see [Apple guidance](https://support.apple.com/en-us/102445).
 
@@ -123,7 +123,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 ## Version history
 
-**0.4.2 · Windows stable** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
+**0.4.2 · Windows stable, Mac public beta** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
 
 **V0.4.1 · Windows stable, Mac public beta** Fixed known issues. [Release notes](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
@@ -158,7 +158,7 @@ This is the public software distribution and update repository for Wutong Trade 
 
 | Version | Highlights | Status |
 | --- | --- | --- |
-| 0.4.2 | Fixed known issues. | Windows stable |
+| 0.4.2 | Fixed known issues. | Windows stable, Mac public beta |
 | V0.4.1 | Fixed known issues. | Windows stable, Mac public beta |
 | V0.4.0 | New AI settings, required category attributes and image history. | Windows stable, Mac public beta |
 | V0.3.9 | Category-specific listing rules and pricing. Fixed known issues. | Windows stable · Mac public beta |

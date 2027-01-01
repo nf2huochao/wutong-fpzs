@@ -5,7 +5,7 @@
 | 平台与版本 | 下载安装包 | 新手指南 |
 | --- | --- | --- |
 | Windows V0.4.2 · 10 / 11 · 64 位 | [下载 Windows 版（EXE）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-setup-V0.4.2-b0044.exe) | [Windows 中文 V0.4.2 PDF](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/wutong-guide-V0.4.2.pdf) |
-| Mac V0.4.1 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.1-b0042/Wutong-0.4.1-macOS-arm64-beta.dmg) | [Mac 安装与升级](docs/USER-GUIDE.md#mac) |
+| Mac 0.4.2 公开测试版 · Apple 芯片 · macOS 15+ | [下载 Mac 测试版（DMG）](https://github.com/nf2huochao/wutong-fpzs/releases/download/V0.4.2-b0044/Wutong-0.4.2-macOS-arm64-beta.dmg) | [Mac 安装与升级](docs/USER-GUIDE.md#mac) |
 
 > **Mac 公开测试版**仅支持 Apple 芯片及 macOS 15 或更高版本，不支持 Intel Mac。应用仅作临时签名，未经 Apple Developer ID 签名及公证，系统可能阻止打开。遇到拦截请停止安装，保留系统安全保护并查看 [Apple 说明](https://support.apple.com/zh-cn/102445)。
 
@@ -123,7 +123,7 @@
 
 ## 版本更新历史
 
-**0.4.2 · Windows 正式版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
+**0.4.2 · Windows 正式版、Mac 公开测试版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.2-b0044)
 
 **V0.4.1 · Windows 正式版、Mac 公开测试版** 修复了已知问题。 [发行说明](https://github.com/nf2huochao/wutong-fpzs/releases/tag/V0.4.1-b0042)
 
@@ -158,7 +158,7 @@
 
 | 版本 | 主要内容 | 发布状态 |
 | --- | --- | --- |
-| 0.4.2 | 修复了已知问题。 | Windows 正式版 |
+| 0.4.2 | 修复了已知问题。 | Windows 正式版、Mac 公开测试版 |
 | V0.4.1 | 修复了已知问题。 | Windows 正式版、Mac 公开测试版 |
 | V0.4.0 | 新增 AI 配置中心，自动列出类目必填项，支持从生成历史换图。 | Windows 正式版、Mac 公开测试版 |
 | V0.3.9 | 新增按品类配置商品资料和报价规则。修复已知问题。 | Windows 正式版 · Mac 公开测试版 |
